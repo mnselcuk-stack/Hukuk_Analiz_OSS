@@ -14,14 +14,14 @@ No real case records, customer data, private configuration, API keys or commerci
 
 ## Quick start
 
-Python 3.12 is the tested target in the preceding private staging candidate.
+Python 3.12 is the tested target on Windows and Ubuntu.
 
 ```sh
 python -m unittest discover -s araclar -p "test_*.py" -v
 python demo.py
 ```
 
-The preceding staging candidate ran all 67 synthetic tests successfully on Windows and Linux (134 test executions); public-repository CI results must be verified separately. No live AI-service integration or legal-rule accuracy test is claimed.
+The public repository independently passed all 67 synthetic tests on Windows and Ubuntu (134 test executions), and the offline demo succeeded on both. See [TEST-RESULTS.md](TEST-RESULTS.md) for the exact tested revision and CI evidence. No live AI-service integration or legal-rule accuracy test is claimed.
 
 ## Safety and scope
 

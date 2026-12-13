@@ -46,7 +46,29 @@
     "windows": "67 passed",
     "total_executions": 134
   },
-  "public_ci": "not verified at publication",
+  "public_ci": {
+    "status": "verified_success",
+    "tested_commit": "ca8b8722f993e697c67232ccf4bd2d2a82dfad4f",
+    "run_id": 49152957620,
+    "run_url": "https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49152957620",
+    "linux": {
+      "job_id": 151203828285,
+      "python": "3.12.16",
+      "passed": 67,
+      "failed": 0,
+      "skipped": 0,
+      "demo": "success"
+    },
+    "windows": {
+      "job_id": 151203828561,
+      "python": "3.12.10",
+      "passed": 67,
+      "failed": 0,
+      "skipped": 0,
+      "demo": "success"
+    },
+    "total_executions": 134
+  },
   "license_status": "pending",
   "rights_review": "pending"
 }
