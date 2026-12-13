@@ -12,3 +12,5 @@ Karşılaştırma: v2.1 ana planının genel/özel ayrımı, proje anayasası, M
 | Tarihsel planlar/komutlar ve bütün devralınmış talimatlar | Tam kaynak bazlı eşleme bitmedi; bazı kaynaklara erişim olmadı |
 | Bağımsız denetim | Açık; bu kayıt üretici iç kontrolüdür |
 Bu denetim tarihsel bütün hükümlerin eksiksiz aktarım sertifikası değildir. Geçersiz/iptal edilmiş kural yeniden yürürlüğe konulmaz. Somut proje hükümleri yalnız özel proje içinde kalır.
+
+Ek inceleme: önceki v1.4 proje planı ve yürürlükte aktarılan eski komut metninin kaynak doğruluğu, okuma, tek hesap genel yöntemi, Ç1–Ç5, KONTROL, rol ve teslim hükümleri yeniden okundu; genel maddeler eklendi. Özel hukuk tezleri ve vaka talimatları taşınmadı. Tam tarihsel kayıt eşlemesi açık.
