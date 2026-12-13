@@ -1,0 +1,25 @@
+name: Public synthetic regression
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Public source, layout and replay tests
+        run: node tests/distribution-tests.mjs
+      - name: Optional Apps Script mock tests
+        run: node tests/installer-mock.mjs
