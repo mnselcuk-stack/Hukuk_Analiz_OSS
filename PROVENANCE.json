@@ -1,0 +1,52 @@
+{
+  "candidate": "0.2.0-rc1",
+  "origin": "existing legal analysis system; clean snapshot, no inherited Git history",
+  "source_files": [
+    {
+      "path": "araclar/deterministik.py",
+      "git_blob_sha": "2cb367887681425e9b982f0f4b1e2950dad4c543"
+    },
+    {
+      "path": "araclar/model_bridge.py",
+      "git_blob_sha": "31ff5bc933880396042ecac15f8d3000b7c77b65"
+    },
+    {
+      "path": "araclar/ofis_store.py",
+      "git_blob_sha": "f83b8cad9de737225e82bf862e8cfaaa93d42353"
+    },
+    {
+      "path": "araclar/test_deterministik.py",
+      "git_blob_sha": "5e1c6b11c113fbd7b4ff72db01c6d626988941ea"
+    },
+    {
+      "path": "araclar/test_model_bridge.py",
+      "git_blob_sha": "524cf164034079a3a4068ca85cf1675b884137d6"
+    },
+    {
+      "path": "araclar/test_store.py",
+      "git_blob_sha": "32a9e35596cbf3a27fe86021d277b73a23588e42"
+    },
+    {
+      "path": "demo.py",
+      "git_blob_sha": "b6137152640632e43a39d759bd84bef1c086f0ef"
+    },
+    {
+      "path": ".gitignore",
+      "git_blob_sha": "d4ee9f4921998c1db45b27c5c74444ef4a5e16d1"
+    }
+  ],
+  "test_methods": {
+    "deterministic": 36,
+    "cli_bridge": 9,
+    "store": 22,
+    "total": 67
+  },
+  "staging_tests": {
+    "linux": "67 passed",
+    "windows": "67 passed",
+    "total_executions": 134
+  },
+  "public_ci": "not verified at publication",
+  "license_status": "pending",
+  "rights_review": "pending"
+}
