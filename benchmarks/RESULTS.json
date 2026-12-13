@@ -21,6 +21,16 @@
     "continuity": true,
     "coverageUnits": 12
   },
+  "derived": {
+    "x": 400,
+    "aClaim": 400,
+    "bX": 400,
+    "bY": 200,
+    "naiveTotal": 1000,
+    "uniqueClaimTotal": 600,
+    "unverifiedClaim": 200,
+    "finalLegalEntitlement": null
+  },
   "checks": [
     {
       "name": "unique canonical count",

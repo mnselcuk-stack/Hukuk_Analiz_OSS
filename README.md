@@ -26,3 +26,5 @@ Apache-2.0. Use only authorized private sources. Never publish actual case conte
 ## Open-source distribution / Açık kaynak dağıtımı
 [English README](README.en.md) · [English user guide](docs/en/USER-GUIDE.md) · [Codex repository skill](.agents/skills/hukuk-analiz-drive/SKILL.md) · [Synthetic example](examples/synthetic-linked-cases/README.md) · [Benchmark protocol](benchmarks/PROTOCOL.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md).
 Optional offline checklist: `node tools/drive-checklist.mjs plan DEMO CASE-A CASE-B`. Run `node tests/distribution-tests.mjs` for deterministic regression. These utilities do not contact Drive, grant access or replace AI–Drive installation. Real model tokens and comparative AI accuracy have not yet been measured.
+
+[Offline tools and manifest format](tools/README.md).
