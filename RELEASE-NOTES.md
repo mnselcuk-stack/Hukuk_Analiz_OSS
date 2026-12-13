@@ -4,3 +4,6 @@ Main distribution is now the generalized Google Drive integrated case-analysis s
 - Restored the original AI–Drive setup as the primary path. Apps Script is optional. Added user-ready setup/independent audit commands and two handoff templates; restored all 11 constitution clauses.
 
 - Verified native single-case setup and existing-object reconciliation using real Drive/Docs/Sheets; preserved open/error technical log layout and filter formula in the public schema. Recorded verification limits.
+
+## 2.1-drive-rc2 preparation
+Added reusable skill, bilingual entry points and English operational guide, a public fictional test corpus, optional offline validation and reproducible replay metrics, benchmark protocol and contribution governance. The native Drive workflow remains unchanged. Actual model comparisons remain pending.

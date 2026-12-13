@@ -1,0 +1,10 @@
+# Comparative performance evaluation / Karşılaştırmalı performans deneyi
+Two levels must never be conflated.
+
+## A. Deterministic replay (included)
+Run node tests/distribution-tests.mjs. Same artificial corpus, same seven known source references, interruption after two canonical documents. Baseline restarts source processing; checkpoint mode resumes the remaining sources. Measure physical/canonical counts, unique lines, repeated line reads, characters processed, reference checks and continuity. Characters are NOT tokens. This engineered baseline demonstrates a checkpoint mechanism, not a measured advantage over actual AI users.
+
+## B. Actual AI/Drive experiment (not yet measured)
+Use identical model/version, plan, input corpus, connector permissions, budget and instructions except checkpoint method. Isolate private folders per trial. Randomize order and perform at least 5 paired repetitions if feasible; disclose actual sample size. Compare a normal fresh-session analysis without the shared checkpoint against the complete Drive workflow; require the same full coverage and ground truth. Record errors, interruptions, repeated work, all tool calls and actual model usage counters (input/output/cached tokens only if provided by platform). Do not infer token count from characters, costs from plan prices or elapsed time from timestamps without evidence. Record failures and incomplete runs, not only successful runs.
+
+Metrics: unique source coverage = verified unique lines / 12; exact source attribution = verified correct references / required references; factual error rate = incorrect claims / checked claims; duplicate work = repeated verified read units; continuity = resumed correct checkpoint and preserved IDs/rows; token usage = reported actual tokens; elapsed = observed start/end. Record distinct scopes and missing measurements as null. A user-selected independent reviewer grades source claims against the fixture. Report paired differences and sample sizes; do not declare model or legal superiority from deterministic replay. No genuine case data, private IDs or URLs may enter public results.

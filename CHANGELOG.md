@@ -1,0 +1,7 @@
+# Changelog
+## 2.1-drive-rc2 — distribution preparation
+- Restored the original native AI–Drive method and user-mediated review.
+- Added repo-scoped skill, English operation guide, public synthetic corpus, offline checklist/manifest validator, deterministic replay and protocol for actual model benchmarks.
+- Added contribution and issue templates. No actual AI token benchmark or independent acceptance claimed.
+## 2.1-drive-rc1
+- Initial generalized standard, schemas and optional installer; real single-case connector setup/reconciliation and limited synthetic analysis recorded separately.

@@ -1,2 +1,4 @@
 # Contributions
 Apache-2.0 Section 5 applies. Use synthetic fixtures only. Preserve binding requirements, schema identity and independent review. Explain changes, tests, limitations and compatibility. No real litigation materials, private source references or credentials.
+
+Use a feature branch and pull request. Explain the problem, affected rules and schema compatibility. Run node tests/distribution-tests.mjs; if changing the optional installer run node tests/installer-mock.mjs. Include reproducible synthetic evidence and distinguish actual connector testing, deterministic replay and model evaluation. Update CHANGELOG.md, tests and affected Turkish/English guidance. Report issues with the templates. Independent review and release readiness remain explicit; no automatic release acceptance. Do not upload private records.

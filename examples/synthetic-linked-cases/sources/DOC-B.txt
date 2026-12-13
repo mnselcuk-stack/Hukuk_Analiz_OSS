@@ -1,0 +1,4 @@
+SYNTHETIC SOURCE B — not a real document.
+Case B claims the same X difference of 400 and separate Y of 200 test units.
+X is a shared operation and must be counted once across cases.
+There is no independent realization record for Y.

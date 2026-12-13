@@ -1,0 +1,4 @@
+SYNTHETIC SOURCE A — not a real document.
+Operation X: proposed 1000 test units; realized 600 test units.
+Case A claims the difference of 400 test units.
+Counterargument: a proposal is not a final entitlement.

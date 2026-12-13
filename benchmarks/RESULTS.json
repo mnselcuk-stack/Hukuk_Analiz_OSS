@@ -1,0 +1,59 @@
+{
+  "baseline": {
+    "mode": "restart",
+    "uniqueSources": 3,
+    "readUnits": 20,
+    "duplicateReadUnits": 8,
+    "charactersRead": 1098,
+    "sourceQuoteChecks": 7,
+    "sourceQuoteErrors": 0,
+    "continuity": true,
+    "coverageUnits": 12
+  },
+  "checkpoint": {
+    "mode": "checkpoint",
+    "uniqueSources": 3,
+    "readUnits": 12,
+    "duplicateReadUnits": 0,
+    "charactersRead": 658,
+    "sourceQuoteChecks": 7,
+    "sourceQuoteErrors": 0,
+    "continuity": true,
+    "coverageUnits": 12
+  },
+  "checks": [
+    {
+      "name": "unique canonical count",
+      "ok": true
+    },
+    {
+      "name": "physical sources",
+      "ok": true
+    },
+    {
+      "name": "grounded fact references",
+      "ok": true
+    },
+    {
+      "name": "complete coverage after interruption",
+      "ok": true
+    },
+    {
+      "name": "same grounded output",
+      "ok": true
+    },
+    {
+      "name": "no duplicate read with checkpoint",
+      "ok": true
+    },
+    {
+      "name": "naive vs deduplicated amount",
+      "ok": true
+    },
+    {
+      "name": "unverified claim remains open",
+      "ok": true
+    }
+  ],
+  "limitations": "Deterministic source replay, not a model benchmark. No measured token, latency, hallucination or legal accuracy comparison."
+}

@@ -1,0 +1,11 @@
+# Synthetic linked cases / Sentetik bağlantılı davalar
+This is a complete **small source corpus with expected answers**, not a real legal case or a pre-created live Drive project. / Bu, kurgu kaynak ve beklenen sonuç setidir; canlı Drive projesi değildir.
+
+1. Create a private synthetic test source folder with separate CASE-A, CASE-B and ORTAK folders. Import the four text files below from sources/; keep the identical duplicate in the corpus. Do not provide real litigation data.
+2. Give the AI the KURULUM command from docs/KURULUM.md, with your own test folder links and short name DEMO. Use the original direct Drive method; no script required. The AI creates both independent cases and the shared layer, then supplies handoff and independent review prompts.
+3. BAŞLAT / DEVAM: use M-1 to reconcile 4 physical files / 3 canonical documents / 12 unique lines (including titles). M-2 reads all unique lines; duplicate DOC-A-COPY links to DOC-A. M-3 records the seven exact source references in fixture.json and all counter-evidence; M-4 reconciles X and Y. M-5 uses only the fictional test rule; M-6 keeps missing Y realization open; M-7 proposes alternatives without asserting entitlement. M-8 gives the independent audit prompt, and the user transfers it to a reviewer. Gates remain open until their real criteria and acceptance are met.
+4. Interrupt after two canonical documents; resume from the central checkpoint in a new session. Reissue KURULUM; compare actual IDs, headers, existing rows and source integrity. Do not delete or create duplicate objects.
+5. Compare against fixture.json. Expected: X=1000−600=400; A claims 400; B claims 400+200; naive sum 1000; deduplicated claim sum 600; Y's 200 unverified; no final legal entitlement. Retain adverse evidence, source locations and both case reports plus shared synthesis.
+6. Local deterministic tests: node tests/distribution-tests.mjs. Generate an offline checklist: node tools/drive-checklist.mjs plan DEMO CASE-A CASE-B. Live Drive evidence must come from your own connector; offline tests do not prove live installation.
+
+All test numbers are artificial, not actual claim amounts. Real model evaluation instructions: benchmarks/PROTOCOL.md.

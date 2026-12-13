@@ -1,0 +1,2 @@
+# Hukuk Analiz OSS
+AI-executed, evidence-based case analysis and project management in authorized Google Drive, Docs and Sheets. Start with [English user guide](docs/en/USER-GUIDE.md), [Turkish standard](README.md), [synthetic example](examples/synthetic-linked-cases/README.md), [repo skill](.agents/skills/hukuk-analiz-drive/SKILL.md), [tests](TEST-RESULTS.md) and [benchmark methodology](benchmarks/PROTOCOL.md). No Apps Script dependency. The actual case data stays private. Apache-2.0.

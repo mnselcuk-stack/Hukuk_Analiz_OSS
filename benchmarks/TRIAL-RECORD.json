@@ -1,0 +1,23 @@
+{
+  "run_id": null,
+  "mode": null,
+  "model_version": null,
+  "connector": null,
+  "paired_trial": null,
+  "source_units": 12,
+  "verified_unique_units": null,
+  "correct_references": null,
+  "required_references": 7,
+  "incorrect_claims": null,
+  "checked_claims": null,
+  "repeated_read_units": null,
+  "resumed_correctly": null,
+  "original_ids_preserved": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "elapsed_seconds": null,
+  "tool_calls": null,
+  "reviewer_result": null,
+  "limitations": []
+}

@@ -1,0 +1,96 @@
+{
+  "description": "Fully fictional source corpus for two linked test cases; no real people, institutions, cases, law, dates or currency. Lines are the unit of coverage.",
+  "cases": [
+    "CASE-A",
+    "CASE-B"
+  ],
+  "interruptAfter": 2,
+  "sources": [
+    {
+      "id": "DOC-A",
+      "case": "CASE-A",
+      "lines": [
+        "SYNTHETIC SOURCE A — not a real document.",
+        "Operation X: proposed 1000 test units; realized 600 test units.",
+        "Case A claims the difference of 400 test units.",
+        "Counterargument: a proposal is not a final entitlement."
+      ]
+    },
+    {
+      "id": "DOC-B",
+      "case": "CASE-B",
+      "lines": [
+        "SYNTHETIC SOURCE B — not a real document.",
+        "Case B claims the same X difference of 400 and separate Y of 200 test units.",
+        "X is a shared operation and must be counted once across cases.",
+        "There is no independent realization record for Y."
+      ]
+    },
+    {
+      "id": "DOC-RULE",
+      "case": "ORTAK",
+      "lines": [
+        "FICTIONAL TEST RULE — not applicable law.",
+        "An unsupported realization cannot be treated as a verified entitlement.",
+        "A shared operation is counted once in the group total.",
+        "The test does not determine a real legal outcome."
+      ]
+    },
+    {
+      "id": "DOC-A-COPY",
+      "case": "CASE-A",
+      "lines": [
+        "SYNTHETIC SOURCE A — not a real document.",
+        "Operation X: proposed 1000 test units; realized 600 test units.",
+        "Case A claims the difference of 400 test units.",
+        "Counterargument: a proposal is not a final entitlement."
+      ]
+    }
+  ],
+  "expected": {
+    "physicalSources": 4,
+    "uniqueSources": 3,
+    "uniqueUnits": 12,
+    "naiveTotal": 1000,
+    "uniqueClaimTotal": 600,
+    "unverifiedClaim": 200,
+    "finalLegalEntitlement": null,
+    "facts": [
+      {
+        "source": "DOC-A",
+        "line": 2,
+        "quote": "Operation X: proposed 1000 test units; realized 600 test units."
+      },
+      {
+        "source": "DOC-A",
+        "line": 3,
+        "quote": "Case A claims the difference of 400 test units."
+      },
+      {
+        "source": "DOC-A",
+        "line": 4,
+        "quote": "Counterargument: a proposal is not a final entitlement."
+      },
+      {
+        "source": "DOC-B",
+        "line": 2,
+        "quote": "Case B claims the same X difference of 400 and separate Y of 200 test units."
+      },
+      {
+        "source": "DOC-B",
+        "line": 3,
+        "quote": "X is a shared operation and must be counted once across cases."
+      },
+      {
+        "source": "DOC-B",
+        "line": 4,
+        "quote": "There is no independent realization record for Y."
+      },
+      {
+        "source": "DOC-RULE",
+        "line": 2,
+        "quote": "An unsupported realization cannot be treated as a verified entitlement."
+      }
+    ]
+  }
+}

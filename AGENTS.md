@@ -1,2 +1,4 @@
 # AI executor instructions
 Read docs/KURULUM.md, docs/ANA-PROJE-PLANI-v2.1.md, docs/WBS-GATES.md, docs/KOMUTLAR.md, docs/KULLANICI-KOMUTLARI.md and all relevant templates. On KURULUM use actual authorized Google Drive/Docs/Sheets tools as the primary path, not Apps Script. Verify existing project first, create missing records only, read back. Deliver the two filled templates/ai documents, permanent instruction, BAŞLAT and copyable independent audit prompt. No actual private content in this repository. Do not claim execution or acceptance without evidence.
+
+Repo-scoped skill: .agents/skills/hukuk-analiz-drive/SKILL.md. For development use examples/synthetic-linked-cases and the offline tests. Do not use private Drive records in CI. Run node tests/distribution-tests.mjs and, for optional helper regressions, node tests/installer-mock.mjs. Never report mock/replay as live AI performance.
