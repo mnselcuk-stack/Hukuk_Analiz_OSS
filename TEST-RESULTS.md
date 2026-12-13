@@ -46,3 +46,6 @@ Direct authorized AI–Drive installation is the primary operating method; optio
 5/5 manifest/layout checks and 8/8 replay checks passed in isolated JavaScript during packaging. The checked-in Node entry points are intended to reproduce these checks; native Node execution is separately verified when available. Baseline restart: 20 line reads, 8 repeated lines; checkpoint: 12 reads, 0 repeated lines. Both processed 12 unique units and matched 7 exact fixture references. These are deterministic replay results, not model evaluation. Actual token usage, real model error rates and paired AI/Drive performance are unmeasured.
 
 Follow-up: 7/7 distribution checks and 8/8 replay checks passed using exact public source texts and updated deterministic functions in isolated JavaScript. Amounts are parsed from fictional source lines; mutation of a source line fails reference and numeric checks. This is not a model-generated prediction or a live connector benchmark.
+
+## Cross-platform CI
+First run 49180918793: Linux 25/25 checks passed; Windows public distribution tests passed but optional installer mock failed because the test's CONFIG matcher assumed LF newlines. Fixed test normalization and repository text attributes; follow-up CI is required to verify the fix.

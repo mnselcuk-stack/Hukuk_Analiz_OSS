@@ -14,6 +14,7 @@ function mockSetup(){
  return {all,target,a,b,config,DriveApp,DocumentApp,SpreadsheetApp,LockService,Logger,root,counts:()=>({folders:[...all.values()].filter(x=>x instanceof Folder).length,files:[...all.values()].filter(x=>x instanceof File).length,sheets:[...all.values()].filter(x=>x instanceof File&&x.mime.endsWith("spreadsheet")).reduce((s,f)=>s+f.object.getSheets().length,0)}),snapshot:()=>JSON.stringify([...all.values()].map(x=>[x.id,x.name,x.parent?.id,x.mime,x.mime?.endsWith("document")?x.object.getBody().getText():x.mime?.endsWith("spreadsheet")?x.object.getSheets().map(y=>[y.name,y.data]):null]))};
 }
 function runTests(source){
+ source=source.replace(/\r\n/g,'\n');
  const h=mockSetup(),code=source.replace(/const CONFIG = [\s\S]*?;\nconst SPEC = /,"const CONFIG = supplied;\nconst SPEC = ");
  const load=new Function("DriveApp","DocumentApp","SpreadsheetApp","LockService","Logger","supplied",code+"\nreturn {KURULUM,SPEC};"),app=load(h.DriveApp,h.DocumentApp,h.SpreadsheetApp,h.LockService,h.Logger,h.config);
  const checks=[];function check(n,fn){try{if(!fn())throw Error("false");checks.push({n,ok:true})}catch(e){checks.push({n,ok:false,err:String(e)})}}
