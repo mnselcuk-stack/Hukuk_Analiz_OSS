@@ -10,3 +10,6 @@
 8. Kaynak dosya adı, kimlik, erişim URL ve gerçek içerik GitHub'a yazılmaz. Public sorun bildirimlerinde sadece sentetik veri kullanılır.
 
 Bu kurulum aracı mevcut Drive standardından türetilmiş yeni bir yardımcıdır; önce sentetik bir özel Drive alanında gerçek Google izinleri ve yeniden çalıştırma denenmelidir. Otomatik arka plan/kota-reset ajanı, OCR servisi veya hukuk doğruluğu garantisi değildir.
+
+
+Her vakada 7 başlangıç kaydını ve gerçek konumlarını bağımsız denetle. Ayrı berat, G0–G4/risk/istisna ve yerleşim manifestosu eksikse G0 açık kalır. A–M veri sözlüğünü mevcut kayıtlarda uygula.

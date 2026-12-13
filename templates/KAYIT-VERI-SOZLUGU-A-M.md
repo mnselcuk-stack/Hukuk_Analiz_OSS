@@ -1,0 +1,16 @@
+# A–M operasyonel veri sözlüğü — genel
+Alanlar mevcut kütük, takip, vaka çıktısı ve kanıt kayıtlarına uygulanır; yeni paralel merkezi tablo zorunlu değildir. Gerçek kaynak ve kimlik alanları yalnız özel çalışma alanında doldurulur.
+
+A — Proje beratı: proje ID, vaka ID, izinli tam kaynak klasörü, ilişkili/öncül dosya, proje sahibi/onay yetkisi, yürütücü, oluşturma zamanı, standart sürümü, amaç/hukuki soru, kapsam ve kapsam dışı, son aşama/doğrulama, teslimatlar, hedef vaka klasörü, başlangıç riskleri, G0 ve kabul.
+B — WBS: paket/alt görev ID, tanım, kapsam, girdi kaynak ID, bağımlılık, sorumlu, hedef/gerçek tarih, durum, çıktı URL, kontrol, kapı, onaylayan, istisna, beklenen/gerçek vaka klasör ID.
+C — Kaynak: DOC_ID, aile, dava ID, ortak, asıl/OCR/hazır metin URL, arşiv yolu, belge no, belge/gönderim/tebligat tarihi, gönderen, muhatap, tür, sayfa/birim, sürüm, SHA256 varsa, asıl/OCR statüsü, olay, WBS, inceleme, tarama, istisna. OCR türevi yeni asıl değildir.
+D — Usul kronolojisi: EVT_ID, dava, olay/tarih türü, tarih, DOC_ID, yapan/muhatap, süre başlangıcı, hesap, son gün, norm, doğrulama, risk. Karar, gönderim, teslim, hukuken tebliğ, öğrenme ve ödeme tarihleri ayrı.
+E — İddia/savunma/delil: CLAIM_ID, dava, hukuk sorusu, iddia, kaynak sayfa, savunma, kaynak sayfa, uyuşmazlık türü, lehe/aleyhe, teknik kontrol, norm, bulgu, güven, açık soru, rapor bölümü.
+F — Mali/illiyet: ITEM_ID, dava, kişi/şirket kimliği, dönem, rapor tür/no/tarih, asıl URL, sayfa, işlem ID, kaynak miktarı/birim, formül, beklenen değer, öneri, tesis, kesinleşme, tahsil, ödeme, illiyet, çift sayım, teyit, istisna. Vergi aslı, ceza, faiz, komisyon, brüt/net ve oranlar yalnız ilgili dava türünde.
+G — Hukuki mesele: ISSUE_ID, dava, soru, norm, olay tarihi sürümü, norm/karar kaynağı, lehe/aleyhe gerekçe, delil gücü, alternatif sonuç, ispat boşluğu, işlem, karar sahibi. Tam metin ile ikincil atıf ayrılır.
+H — RAID: ID, risk/varsayım/sorun/bağımlılık, dava, tanım, delil, olasılık, etki, öncelik, önlem, sorumlu, hedef, durum, güncelleme, kapanış delili. Uydurma puan yok.
+I — Değişiklik: CHANGE_ID, tarih, talep eden, eski/yeni sürüm, belge, gerekçe, WBS, hukuk/hesap etkisi, onay, doğrulayan, kaynak. Karar: DECISION_ID, seçenek, gerekçe, lehe/aleyhe, karar veren, tarih, sonuç, yeniden değerlendirme koşulu.
+J — Kabul: GATE_ID, proje, tarih, WBS, ölçütler, çıktı, kontrol eden, sonuç, istisna/etki, kullanıcı kabulü. Kritik açık G3'ü kapatmaz.
+K — Yeni evrak: SCAN_ID, zaman, kök, eski/yeni kayıt sayısı, yeni/değişen DOC_ID, kapsam dışı, usul/mali/hukuki etki, açılan WBS, rapor sürümü; okuma/ilgililik/istisna ve kaynak bağlantısı. Eklenmesi sunum veya hak kazanımı değildir.
+L — Teslim: DELIVERY_ID, dava, rapor sürümü/URL/kapsamı, kaynak ve hesap sürümü, bağımsız denetim URL, G4, tarih, istisna, kullanıcı kabulü. Rapor: yönetici özeti, kapsam/yöntem, dava/usul, iddia-savunma, delil, mali/teknik, norm/içtihat, lehe/aleyhe, açıklar, sonuç/alternatif, kaynak dizini ve yöntem sınırları.
+M — Bağımsız denetim: FINDING_ID, dava, bulgu, ilk yazar, bağımsız kontrol eden, özgün kaynak, yöntem, DOĞRU/YANLIŞ/TEYİTSİZ, önem, düzeltme, tekrar test, kapanış. Kritik hata yeni sürümle düzeltilir; özgün kaynak/eski sürüm gizlenmez.

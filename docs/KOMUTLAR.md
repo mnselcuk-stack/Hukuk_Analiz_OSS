@@ -7,3 +7,5 @@ DURUM: Bütün proje için acil süreler, görevler, M-1–M-8 ve WBS/kapılar, 
 TARA: İzinli köklerin envanter farkı, yeni/değişen dosyalar, kanonik kimlik adayları ve yeniden açılacak işler. Okuma veya analiz sayılmaz.
 KONTROL: Üretmeyen taraf asıl kaynakla bağımsız denetim yapar; kendi çıktısına iç kontrol denir. Kapsam, hata önemi, kaynak, düzeltme önerisi ve yeniden denetim şartı. Kullanıcı istemedikçe denetim komutu yeni kaynak okuma işini başlatmaz.
 Her işlem sonu somut çıktılar, ilerleme birimleri, açıklar, durma nedeni, GK kontrol noktası ve proje sahibinin yapması gerekenler. Yoksa Yok. Son DEVAM sayacı korunur.
+
+Oturum başı/sonu 7 başlangıç kaydı ve gerçek vaka konumu, kaynak izi, çıktı sürümü, kapı ve son imleci kontrol et. Geçerli sürüm, hipotez revizyonu ve eski kabulün kanıt durumunu koru. 

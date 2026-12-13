@@ -19,3 +19,6 @@ The AI executor must actually have permitted Drive access and supported tools. T
 
 ## License
 Apache-2.0. Personal and case data are excluded; use only material you are authorized to process.
+
+## Additional verification
+The public installer was exercised in an isolated JavaScript mock of Drive/Docs/Sheets. A separate native Google Drive connector pilot verified real file creation, writes and readback on synthetic data. Neither substitutes for executing the Apps Script in Google's runtime or an independent reviewer. See [acceptance evidence](TEST-RESULTS.md) and [requirements review](docs/AKTARIM-DENETIMI.md).

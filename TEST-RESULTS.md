@@ -13,3 +13,8 @@
 - PASS: no private identifiers or Drive source URLs in generated text
 
 These checks ran on the pure configuration/schema/seed functions in JavaScript during packaging. Google Apps Script services, file creation, permission and actual idempotency, AI execution and legal correctness were not tested here. No inherited utility CI is claimed.
+
+## Supplemental tests (pre-correction revision)
+- Actual Google Drive connector pilot: 4 native folders including root, 4 native Docs, 3 native Sheets; 21 tracking tabs, 26-column reading schema, evidence schema; two synthetic sources fully read (10 paragraphs), 2 reading entries, 3 evidence entries and a checkpoint written and read back. Five working file identities remained unchanged on repeated lookup. This is a partial connector-driven pilot, not execution of the complete installer.
+- Synthetic analysis: X = 1000 - 600 = 400; repeated X counted once; separate Y claim 200 remains unverified. No legal outcome asserted. M-8 and all acceptance gates remain open.
+- Isolated JavaScript mock of the published pre-correction installer: 6/6 checks passed (first run, identical second run, 21 tabs, open initial gates, existing work preserved, duplicate folder rejected). Mock created 63 folders including fixture folders, 37 files and 67 sheet tabs. This is not Google Apps Script runtime evidence. The follow-up source change adds two case-start records and an operational dictionary; JavaScript syntax compiled successfully; re-run of changed code and real Apps Script execution still pending.

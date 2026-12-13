@@ -1,0 +1,14 @@
+# Aktarım denetimi — çalışma kaydı
+Karşılaştırma: v2.1 ana planının genel/özel ayrımı, proje anayasası, M/O sırası, kaynak/okuma/kanıt, kontrol noktası, güncel kurulum, v1.4 WBS, A–M kayıt sözlüğü, yerleşim ve iki katmanlı şablon hükümleri. Dava-özel hipotez, tarihler, taraflar, hesaplar, özel URL ve önceki gerçek kabuller aktarılamaz.
+| Hüküm ailesi | Sonuç |
+|---|---|
+| Tam kapsam, okuma, mükerrer, delil merdiveni, M-1–M-8 | Genel standarda aktarıldı |
+| G0–G4/OG0–OG4, bağımsız ve ortak analiz | Aktarıldı |
+| M-2 ayrıntılı kalite ve kaynak sırası | Aktarıldı |
+| Tek merkez, devir, görev sahipliği, kontrollü kayıt | Aktarıldı |
+| Hipotez revizyonu, geçerli sürüm, RACI, önceki kabul | Ek hükümle güçlendirildi |
+| A–M kayıt alanları | Genel sözlük eklendi |
+| 7 vaka başlangıç kaydı | Eksik iki belge kurulum koduna eklendi; yeni sürüm gerçek Drive testi açık |
+| Tarihsel planlar/komutlar ve bütün devralınmış talimatlar | Tam kaynak bazlı eşleme bitmedi; bazı kaynaklara erişim olmadı |
+| Bağımsız denetim | Açık; bu kayıt üretici iç kontrolüdür |
+Bu denetim tarihsel bütün hükümlerin eksiksiz aktarım sertifikası değildir. Geçersiz/iptal edilmiş kural yeniden yürürlüğe konulmaz. Somut proje hükümleri yalnız özel proje içinde kalır.
