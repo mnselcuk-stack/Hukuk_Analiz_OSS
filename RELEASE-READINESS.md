@@ -6,8 +6,8 @@
 - Runtime imports: Python standard library only for the three selected modules; optional Codex/Claude executables are separately supplied.
 - Public offline test run: verified, see TEST-RESULTS.md.
 - Full independent security audit: pending. Scope includes process and environment isolation, data transfer, timeouts, cooperative locking, filesystem permissions and malformed-input handling.
-- Third-party provenance and legal rights: pending. Absence of copyright notices in scanned files does not prove ownership or permission to license.
-- License grant: pending project owner decision; no license currently granted.
+- Third-party provenance: owner confirms necessary licensing rights; independent third-party audit remains pending.
+- License grant: Apache-2.0, explicitly approved by the project owner on 13 December 2026; see LICENSE and NOTICE.
 - Documented external adoption: not established.
 - Public release tag/package registry publication: not established.
 

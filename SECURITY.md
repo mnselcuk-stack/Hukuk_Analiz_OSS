@@ -7,4 +7,4 @@ This is a public release candidate, not a hardened security product. Do not uplo
 - Legal-rule and calendar completeness, reviewer authenticity and source evidence must be verified externally. A format-valid result or matching hash is not a verified fact.
 - Report potential vulnerabilities privately to the repository owner; do not disclose sensitive data in public issues. A dedicated security reporting channel has not yet been configured.
 
-Full independent security, third-party provenance and licensing review remain pending. Public visibility is not a security certification or an open-source license.
+Full independent security and third-party provenance review remain pending. Apache-2.0 licensing is approved; it is not a security certification.

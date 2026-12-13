@@ -4,4 +4,4 @@ Three existing Python modules and 67 synthetic test methods, exported as a clean
 
 The preceding staging candidate reported 67/67 passing tests on Ubuntu Python 3.12.16 and 67/67 on Windows Python 3.12.10. The public snapshot subsequently passed 67/67 tests on each of those platforms as well. See [TEST-RESULTS.md](TEST-RESULTS.md). No live model integration tests, legal correctness certification, third-party rights clearance or completed security audit are claimed.
 
-Pending: licensing decision, independent security and third-party rights checks, and documented external usage. No package registry publication or formal GitHub release is claimed.
+Apache-2.0 licensing approved by the project owner on 13 December 2026. Pending: independent security and third-party provenance checks, and documented external usage. No package registry publication or formal GitHub release is claimed.

@@ -1,6 +1,6 @@
 # Hukuk Analiz OSS
 
-Public release candidate v0.2.0-rc1 — licensing decision pending.
+Open-source release candidate v0.2.0-rc1 — Apache-2.0.
 
 Reusable verification and evidence-processing tools extracted from an existing AI-assisted legal research system. This repository is a standalone candidate, not the complete legal case management product.
 
@@ -33,4 +33,4 @@ Mevcut Hukuk Analiz sisteminden ayrıştırılmış üç bağımsız Python mod�
 
 ## License
 
-No open-source license has been granted yet. Public visibility does not itself authorize reuse or redistribution. The project owner's licensing decision is pending.
+Licensed under the [Apache License, Version 2.0](LICENSE). This license covers this repository's distributed work, not the separate private product or case records. See [NOTICE](NOTICE).
