@@ -1,15 +1,54 @@
-# KURULUM — Google Drive
+# KURULUM — Google Drive bağlantısı ile çalışan yapay zekâ
+Bu, mevcut sistemin asıl kurulum yöntemidir. GitHub dağıtım kaynağı; kullanıcının özel Google Drive alanı çalışma ortamı; yetkili yapay zekâ yürütücüdür. Apps Script, kod çalıştırma veya özel API anahtarı zorunlu değildir.
 
-1. İzinli kaynak arşivlerini kendi Google Drive hesabında oluştur. OCR/UYAP altında yalnız seçili davalar; GİB/UETS/CİMER ve diğer kaynaklar yalnız kullanıcının izin verdiği köklerden. Özgün belgeler özel kalır.
-2. Google Apps Script (script.google.com) üzerinde yeni bir proje aç. apps-script/Code.gs içeriğinin tamamını yapıştır. Dosyanın başındaki CONFIG alanını kendi proje kodun, özel hedef Drive klasör ID'n, her davanın kodu ve kaynak klasör ID'si, izinli ortak kökler ile doldur. Örnekler gerçek veri değildir. CONFIG içinde kaynak ve çalışma kökleri farklı olmalıdır.
-3. Önce validateConfiguration fonksiyonunu çalıştır. Ardından KURULUM fonksiyonunu çalıştır ve Google'ın izin ekranını incele. Kod yalnız kendi hesabındaki Drive, Docs ve Sheets nesneleriyle çalışır; dış ağa veri gönderen kod yoktur. Kurulum günlüğündeki proje kökü URL'sini kaydet.
-4. Oluşan kökte 00 ana plan, önce oku, 20 standart takip sekmesi + Karar ve Sunulmuş Beyan Kütüğü, A:Z okuma kütüğü, kanıt tablosu/dosyası, teknik ve aktif günlük, kaynak haritası, her dava için 00–10/ocr ve ayrı plan/takip; çoklu davada ortak analiz klasörleri. Kurulum yeniden çalıştırılırsa mevcut kayıtlar korunur; mevcut uyumsuz başlık veya aynı adlı birden fazla dosya varsa hata verir.
-5. Her yetkili AI platformunda proje oluştur. Oluşturulan iki proje belgesini ve kalıcı talimatı kullan; özel Drive bağlantılarına sadece yetkili hesaplar erişsin. Her sistem kendi okuma/yazma erişimini fiilen test etsin. Bir yürütücü KURULUM'u yapar, üretmeyen sistem bağımsız denetler. G0 varsayılan AÇIK, elle/AI doğrulaması gerekir.
-6. BAŞLAT, DEVAM, DURUM, TARA, KONTROL komutlarını kullan. Kaynak okuma, hukuki değerlendirme ve denetim AI tarafından yetkili araçlarla yapılır; Apps Script sadece kurulum ve yapısal kontrolü sağlar. Kurulum çalışmış olsa bile analiz tamamlandı demek değildir.
-7. Mevcut projeyi uyarlarken önce aynı isim/kimliği bul; geçmişi silme. Farklı eski yerleşim varsa önce envanter/konum eşleme ve bağımsız denetim; otomatik birleştirme yapılmaz. Kopya/manifesto sekmesi geçmiş ve istisna izidir; güncel yöntem kaynakları özgün konumunda okur, rutin fiziksel kopyalama yapmaz.
-8. Kaynak dosya adı, kimlik, erişim URL ve gerçek içerik GitHub'a yazılmaz. Public sorun bildirimlerinde sadece sentetik veri kullanılır.
+## Kullanıcının vereceği tek başlangıç komutu
+```
+KURULUM
+Açık kaynak standart: https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS
+Proje kısa adı: [PROJE]
+İzinli dava klasörü bağlantısı veya bağlantıları: [ÖZEL DRIVE BAĞLANTILARI]
+```
+Kullanıcı kısa ad ve bağlantıları kendi özel sohbetinde belirtir. Kaynaklar ve çalışma kayıtları Public GitHub'a aktarılmaz. GPT/Claude veya eşdeğer yürütücü, gerçek Drive, Docs ve Sheets okuma/yazma araçlarına sahip olmalıdır. Sadece okuma yetkisi varsa kuruldu iddiasında bulunma; eksik yetkiyi bildir. Bağlantısı olan yürütücü kurulum işini kullanıcıya yüklemez.
 
-Bu kurulum aracı mevcut Drive standardından türetilmiş yeni bir yardımcıdır; önce sentetik bir özel Drive alanında gerçek Google izinleri ve yeniden çalıştırma denenmelidir. Otomatik arka plan/kota-reset ajanı, OCR servisi veya hukuk doğruluğu garantisi değildir.
+## Yürütücünün bağlayıcı işlem sırası
+1. GitHub'dan ANA-PROJE-PLANI-v2.1, WBS-GATES, KOMUTLAR, KURULUM ve bütün ilgili şablonları gerçekten oku. Genel standardı eksiksiz uygula; kişisel olgu/istem/tez doğrulanmadan yazılmaz. Dava kimliğini, izinli kökleri ve mevcut erişimi doğrula. Kaynakları özel tut.
+2. Kullanıcının Dava Analiz alanında aynı dava ve önceki proje kayıtlarını ara. Varsa onu denetle ve uyarlayarak eksiklerini tamamla; mevcut dosyaları, onayları, okuma ve hesapları koru. Mükerrer proje, aktif günlük veya takip tablosu oluşturma. Uyuşmayan eski kayıtları silme/taşıma; gerekçeli ARŞİV yönlendirmesi ve RAID kaydı oluştur. İlgili kökü bulamazsan güvenli biçimde bildir, tahmin etme.
+3. Yeni projede Dava Analiz/gpt-N (tek dava) ya da Dava Analiz/gpt-N-M (bağlı davalar) yapısını gerçek Drive klasörleriyle kur. Proje kısa adını kullanıcıyla belirle; tek davada vaka ağacı doğrudan proje kökünde, çoklu davada DAVALAR/gpt-N, DAVALAR/gpt-M altında. Ortak mevzuat/içtihat Dava Analiz/_ORTAK/MEVZUAT ve ICTIHAT alanlarında bir kez tutulur.
+4. Aşağıdaki zorunlu kayıtları gerçek Google Docs ve Google Sheets olarak oluştur; yalnız Markdown çıktısı, dosya listesi veya klasör oluşturmak yeterli değildir. Her adımda önce aynı ad ve türdeki mevcut dosyayı ara; mevcut kayda yazmadan önce oku. Dosya kimliği, gerçek üst klasör, tür ve içerik başlıklarını geri okuyarak doğrula.
+5. İzinli kaynak ailelerini ve kök bağlantılarını Kaynak sekmesine ve kaynak haritasına yaz. UYAP/OCR/GİB/CİMER/UETS ve ilgili diğer izinli kaynaklar; yeni kaynağı mevcut sisteme ekle. Mevcut özgün konumlarından oku; rutin fiziksel kopyalama yok. Kapsamı kullanıcıya bildir; verilen BAŞLAT metniyle başlatması bildirilen başlangıç kapsamının kabulüdür. Kaynak erişimi engelliyse kaynak kaydını açık tut.
+6. WBS 00–12, ayrı G0–G4, M-1–M-8 görevlerini; çoklu davada O-00–O-08 ve OG0–OG4 ile M-3/O…M-7/O alt adımlarını kaydet. Gerçekleşmemiş işleri tamamlandı yazma. Acil süreleri belirle; kaynakla henüz doğrulanamayanları açık görev olarak kaydet.
+7. Kendi oturumunun okuma/yazma yetkilerini fiilen test et; oluşturulan kayıtları geri oku. Yetkiyi diğer platform adına doğrulama. Mükerrer veya çelişkili kayıt varsa durumu açıkça raporla; önceki işi silme. G0 bağımsız denetim ve kullanıcı kabulü gerçekleşene kadar açık kalır.
+8. Kullanıcıya gerçek bağlantıları, kapsamı, erişim/yazma ve geri okuma sonucunu, açıkları, iki proje yönlendirme belgesini, kalıcı talimatı, hazır BAŞLAT metnini ve başka yetkili yapay zekâya yapıştırılacak bağımsız KURULUM denetim komutunu ver. Başka yapay zekâyı otomatik çalıştırma zorunluluğu yoktur. Denetim komutu üretildi diye bağımsız denetim yapılmış sayılmaz. Kullanıcı denetim sonucunu yürütücüye iletir; yürütücü eksikleri giderir.
 
+## Zorunlu merkezi kayıt seti
+| Konum | Ad | Tür / içerik |
+|---|---|---|
+| Kök | 00-ANA-PROJE-PLANI-v2.1__PROJE__BUTUNLESIK-DAVA-YONETIMI | Google Doc; genel standart, doğrulanmamış vaka alanları |
+| Kök | 00-ONCE-BUNU-OKU__DAVALAR__DEVIR-VE-CALISMA-PROTOKOLU | Google Doc; kayıt bağlantıları ve çalışma sırası |
+| Kök | 00-PROJE__BAGIMSIZ-ORTAK-TAKIP-v1.4 | Google Sheet; SCHEMAS.json tracking sekmeleri, vaka etkisi sütunları yeni vaka kodlarına göre |
+| Kök | PROJE-OKUMA-KUTUGU-v1 | Google Sheet, Untitled, A:Z; tek okuma ve değerlendirme kaydı |
+| Kök | PROJE-TEZ-KANIT-TABLOSU-v1 | Google Sheet; genel kanıt alanları, özel hesaplar ancak onaylı hipotezle |
+| Kök | PROJE-ORTAK-KANIT-DOSYASI-v1 | Google Doc |
+| Günlük/ | PROJE-AKTIF-ISLEM-GUNLUGU-v1 | Google Doc; GÜNCEL NOKTA, GK-n, yürütücü ve geri okuma çapası |
+| Günlük/ | PROJE Teknik İşlem Günlüğü | Google Sheet; Açık ve Hatalı, Kayıtlar; 15 teknik alan, açık/hatalı komutların görünümü |
+| Kök | 00-OCR-TEK-KAYNAK__PROJE__KAYNAK-HARITASI-VE-OKUMA-DURUMU | Google Doc |
+| Kök | ocr/UYAP, GİB, UETS, CİMER | Klasörler; özgün kaynak bağlantıları kullanılır, boş kalabilir |
+| Kök (çoklu dava) | ORTAK-STRATEJI-VE-CAPRAZ-ANALIZ | SCHEMAS.json commonDirectories; ayrı ortak esaslı analiz |
+Şema kaynağı templates/SCHEMAS.json ve eş CSV'lerdir. 20 temel takip sekmesi ve sonradan benimsenen Karar ve Sunulmuş Beyan Kütüğü; özel analiz sekmeleri onaysız eklenmez. Başlangıç satırlarında gerçek kaynak, görev, durum ve kapı kayıtları olmalıdır. Gerçek dava hakkında içerik bulunmadığında DOĞRULANMADI.
 
-Her vakada 7 başlangıç kaydını ve gerçek konumlarını bağımsız denetle. Ayrı berat, G0–G4/risk/istisna ve yerleşim manifestosu eksikse G0 açık kalır. A–M veri sözlüğünü mevcut kayıtlarda uygula.
+## Her vaka için bağımsız kayıt seti
+SCHEMAS.json caseDirectories içindeki 00–10 ve ocr ağacı. Her vakada yedi başlangıç kaydı:
+(1) 00-DAVAYA-OZEL-ANA-PROJE-PLANI klasöründe doldurulmuş kişisel olmayan vaka planı şablonu; ayrıca 00,01,02,03,04,08,09 yürürlükteki yöntem belgelerinin somut kopyaları.
+(2) 00-ONCE-BUNU-OKU/GUNCEL-DURUM: berat, geçerli sürüm, son imleç ve açık işler.
+(3) 01-PROJE-YONETIMI/WBS-00-12 BASLANGIC-YERLESIM-KAYDI.
+(4) 02-KAYNAK-KUTUGU/TEK-OCR-KAPSAM-VE-ACIK-ISTISNALAR.
+(5) 08-KALITE-RISK-KABUL/G0-G4-RISK-ISTISNA-KABUL.
+(6) 10-KAYNAK-REFERANSLARI/KAYNAK-HEDEF-YERLESIM-MANIFESTOSU.
+(7) Plan klasöründe ayrı vaka takip Google Sheet'i.
+Analiz yapılmadan 03–07 ve 09'a sahte rapor koyma. Her somut çıktı gerçek vaka klasörüne; ortak çıktı ortak alana. Şablon içeriklerini aynen kullan, özel alanları kaynakla doldur.
+
+## Devir ve bağımsız kontrol
+Yürütücü iki Markdown yönlendirme dosyasını (00-PROJE-BUTUNLESIK-DAVA-YONETIMI-GPT-CLAUDE-ORTAK-CALISMA-SISTEMI.md ve 01-DEVIR-KAYDI-GUNCEL.md) templates/ai örneklerinden gerçek özel kayıt bağlantılarıyla üretip kullanıcıya sunar. Platform proje alanına yalnız bu iki belge ve kalıcı talimat konur. BAŞLAT ve KONTROL metinleri de kullanıma hazır üretilir. Bağımsız denetçi aynı Drive kayıtlarını açar, yeni kurulum yapmaz ve yürütücünün kayıtlarını değiştirmez; UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL, kaynak dayanağı, önem ve düzeltme bildirir. Şablonlar: docs/KULLANICI-KOMUTLARI.md.
+
+## İsteğe bağlı Apps Script
+apps-script/Code.gs ayrı yardımcı alternatiftir. Doğrudan AI–Drive yöntemi için gerekmez. Yardımcıyı kullanmayı seçen kişi kendi özel CONFIG değerlerini girer ve Google izinlerini kendi ortamında onaylar; gerçek Apps Script testi ayrı statüdedir. Script'in eksikleri ana yöntem için kabul engeli değildir. Script ile kurulumda da aynı standart, gerçek kayıt doğrulaması, devir ve denetim komutu gereklidir.

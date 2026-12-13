@@ -1,6 +1,6 @@
 {
   "source": "Google Drive shared integrated case management standard v2.1; v1.4 WBS, record schema, case plan and two-layer templates; current tracking/reading/technical header structures",
-  "transformation": "generalized Turkish operational rules, blank schemas, newly authored Apps Script installer; no private source URLs or identifiers",
+  "transformation": "generalized v2.1 Drive-native AI operation and original connector setup method, blank schemas, optional newly authored Apps Script helper; private source data excluded",
   "license": "Apache-2.0",
   "scope": "public distribution candidate, not full audited operational acceptance"
 }

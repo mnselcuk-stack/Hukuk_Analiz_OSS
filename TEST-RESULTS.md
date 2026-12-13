@@ -31,3 +31,6 @@ These checks ran on the pure configuration/schema/seed functions in JavaScript d
 - PASS: 26 reading columns
 - PASS: duplicate rejected
 Mock totals (including fixture folders): 63 folders, 41 files, 67 sheet tabs. Run locally: node tests/installer-mock.mjs. No real Google runtime or independent reviewer.
+
+## Primary-method correction
+Direct authorized AI–Drive installation is the primary operating method; optional Apps Script runtime is not a blocker for this method. The earlier native connector pilot is partial evidence; full native setup/rerun tests and a user-copyable audit packet are tracked separately. Independent review actually performed is distinct from generation of the prompt.

@@ -14,3 +14,5 @@ Karşılaştırma: v2.1 ana planının genel/özel ayrımı, proje anayasası, M
 Bu denetim tarihsel bütün hükümlerin eksiksiz aktarım sertifikası değildir. Geçersiz/iptal edilmiş kural yeniden yürürlüğe konulmaz. Somut proje hükümleri yalnız özel proje içinde kalır.
 
 Ek inceleme: önceki v1.4 proje planı ve yürürlükte aktarılan eski komut metninin kaynak doğruluğu, okuma, tek hesap genel yöntemi, Ç1–Ç5, KONTROL, rol ve teslim hükümleri yeniden okundu; genel maddeler eklendi. Özel hukuk tezleri ve vaka talimatları taşınmadı. Tam tarihsel kayıt eşlemesi açık.
+
+Düzeltme: 11 anayasa hükmü ve kapanış hedefi genel biçimde ayrı ayrı korundu. Güncel kurulum standardı tekrar okunarak asıl yöntem doğrudan AI–Drive olarak yayımlandı. Tek/çoklu vaka yerleşimi, iki yönlendirme belgesi, kalıcı talimat, BAŞLAT ve kullanıcıya verilecek bağımsız denetim komutları açıkça tanımlandı. Apps Script isteğe bağlıdır. Tam tarihsel eşleme henüz kapanmadı.

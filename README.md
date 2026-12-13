@@ -1,24 +1,24 @@
-# Hukuk Analiz OSS — Integrated Legal Case Analysis and Management
+# Hukuk Analiz OSS — Bütünleşik Dava Analiz ve Yönetim Sistemi
+**Google Drive üzerinde çalışan, yapay zekâ tarafından yürütülen, kaynak temelli ve denetlenebilir açık kaynak dava yönetimi standardı.** Çalışan özel v2.1 sisteminin genelleştirilmiş dağıtımıdır; gerçek dava ve özel kaynak kayıtları dağıtım dışıdır.
 
-**Google Drive-native, AI-executed legal research workflow.** Turkish documentation. Generalized from the operational v2.1 shared case-management standard, not a Python/Rust application. This release replaces the earlier unrelated utility-only snapshot on main. Earlier Git history and licensing grants remain.
+## Hemen başla / Getting started
+Google Drive, Docs ve Sheets üzerinde fiilî okuma/yazma erişimi bulunan GPT, Claude veya başka bir yetkili AI yürütücüsüne aşağıdaki komutu kendi özel sohbetinde ver:
+```
+KURULUM [PROJE]
+Standart: https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS
+İzinli dava klasörleri: [KENDİ ÖZEL DRIVE BAĞLANTILARIN]
+```
+Yürütücü [kurulum standardını](docs/KURULUM.md) okuyup gerçek klasörleri, Google Docs ve Sheets kayıtlarını oluşturur; mevcut projeyi yeniden kurmaz. Kullanıcıya iki proje yönlendirme belgesi, kalıcı talimat, BAŞLAT ve başka AI'ya yapıştırabileceği bağımsız denetim komutu sunar. Sonraki oturumlarda BAŞLAT / DEVAM / DURUM / TARA / KONTROL aynı merkezi kayıtlardan çalışır. Apps Script veya ayrı yazılım kurulumu gerekmez.
 
-## Install / Kurulum
-1. [Kurulum](docs/KURULUM.md) talimatını okuyun.
-2. [Apps Script](apps-script/Code.gs) kodunu kendi Google Apps Script projenize kopyalayın; CONFIG alanına yalnız kendi özel Drive klasör kimliklerinizi yazın.
-3. validateConfiguration ve KURULUM çalıştırın. Native Drive folders, Google Docs and Google Sheets are created in your own private workspace. Independently verify G0.
-4. GPT/Claude or another authorized AI executor uses the generated project instructions and central records. BAŞLAT / DEVAM / DURUM / TARA / KONTROL.
+## Sistem
+- [Ana proje planı v2.1](docs/ANA-PROJE-PLANI-v2.1.md) — proje anayasası, M-1–M-8, tam kaynak kapsamı, kaynak ve kanıt izlenebilirliği, iki katmanlı analiz, devir ve denetim.
+- [Kurulum](docs/KURULUM.md) — doğrudan Drive yöntemi, mevcut proje uyarlaması ve zorunlu gerçek kayıtlar.
+- [İş paketleri ve kabul](docs/WBS-GATES.md) — WBS-00–12, O-00–08, G0–G4/OG0–OG4.
+- [Komutlar](docs/KOMUTLAR.md), [kullanıcı komut şablonları](docs/KULLANICI-KOMUTLARI.md), [AI yönlendirme dosyaları](templates/ai/README.md).
+- [Vaka planı](templates/DAVAYA-OZEL-PLAN.md), [şemalar](templates/SCHEMAS.json), [A–M veri sözlüğü](templates/KAYIT-VERI-SOZLUGU-A-M.md), [CSV şablonları](templates/README.md).
+- [İsteğe bağlı Apps Script](apps-script/Code.gs) — yalnız yardımcı otomasyon, asıl çalışma biçimi değildir. [Ayrı testleri](tests/installer-mock.mjs) vardır.
 
-## What is included?
-- [Binding standard](docs/ANA-PROJE-PLANI-v2.1.md): complete-source coverage, canonical identity, full reading and evidence evaluation, M-1..M-8, audit and recovery.
-- [Work packages](docs/WBS-GATES.md): WBS-00..12, common O-00..08, G0..G4 and OG0..OG4 in the main standard.
-- [Commands](docs/KOMUTLAR.md): setup, continuation, status, scan, independent audit.
-- [Case template](templates/DAVAYA-OZEL-PLAN.md), [sheet schema](templates/SCHEMAS.json) and [CSV headers](templates/README.md).
-- [Installation script](apps-script/Code.gs): idempotent named folders, native documents, sheets, initial WBS/gates/task queue, access/readback checks. No private case data, private source IDs or API credentials in distribution.
+## Evidence and status
+The primary implementation is an AI executor using authorized native Google Drive, Docs and Sheets tools, not an Apps Script or standalone executable. The private operational methodology has been generalized for public use. A separate synthetic native connector pilot verified actual file creation, writes, reading and analysis records. Full distribution conformance and reproducible acceptance are tracked in [TEST-RESULTS.md](TEST-RESULTS.md), [RELEASE-READINESS.md](RELEASE-READINESS.md) and [requirements crosswalk](docs/AKTARIM-DENETIMI.md). Independent project review is delivered as a user-copyable prompt; actual review results and human approval are distinct from generating the prompt. No adoption, legal outcome or autonomous background execution is asserted. Earlier unrelated utility CI is not test evidence for this system.
 
-The AI executor must actually have permitted Drive access and supported tools. The installer is a new adaptation; its configuration and structure have local logic checks, **real Google Apps Script execution and end-to-end independent acceptance have not yet been demonstrated for this public distribution**. No automatic cloud agent, quota-reset scheduler, legal outcome promise, or autonomous court filing is included. The prior Python CI is not test evidence for this system.
-
-## License
-Apache-2.0. Personal and case data are excluded; use only material you are authorized to process.
-
-## Additional verification
-The public installer was exercised in an isolated JavaScript mock of Drive/Docs/Sheets. A separate native Google Drive connector pilot verified real file creation, writes and readback on synthetic data. Neither substitutes for executing the Apps Script in Google's runtime or an independent reviewer. See [acceptance evidence](TEST-RESULTS.md) and [requirements review](docs/AKTARIM-DENETIMI.md).
+Apache-2.0. Use only authorized private sources. Never publish actual case content or private Drive identifiers here.
