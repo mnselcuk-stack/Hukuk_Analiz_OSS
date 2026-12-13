@@ -516,5 +516,16 @@
     "DURUM",
     "TARA",
     "KONTROL"
-  ]
+  ],
+  "technicalOpenView": {
+    "sheet": "Açık ve Hatalı",
+    "descriptionCell": "A1",
+    "description": "Son satırı teknik olarak açık, hatalı veya engelli olan komutlar. Kısmi kapanışlar Kayıtlar’da görünür. Delil açıkları ORTAK takip tablosundadır.",
+    "headerRow": 2,
+    "formulaCell": "A3",
+    "formula": "=IFNA(LET(girdi;FILTER(HSTACK('Kayıtlar'!A2:O;ROW('Kayıtlar'!A2:A));'Kayıtlar'!C2:C<>\"\");sonlar;QUERY(girdi;\"select max(Col16) group by Col3 label max(Col16) ''\";0);sirali;SORT(girdi;16;FALSE);goster;MAP(CHOOSECOLS(sirali;16);CHOOSECOLS(sirali;7);CHOOSECOLS(sirali;8);CHOOSECOLS(sirali;4);LAMBDA(konum;asama;durum;komut;AND(COUNTIF(sonlar;konum)>0;NOT(OR(durum=\"DEVREDİLDİ\";AND(OR(REGEXMATCH(LOWER(TO_TEXT(asama));\"kapanış\");komut=\"KURULUM\");OR(durum=\"KISMİ\";durum=\"TAMAMLANDI\")))))));FILTER(CHOOSECOLS(sirali;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15);goster));\"Açık veya hatalı komut kaydı yok.\")",
+    "sourceSheet": "Kayıtlar",
+    "sourceHeaderRow": 1,
+    "frozenRows": 2
+  }
 }

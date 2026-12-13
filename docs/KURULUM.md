@@ -52,3 +52,6 @@ Yürütücü iki Markdown yönlendirme dosyasını (00-PROJE-BUTUNLESIK-DAVA-YON
 
 ## İsteğe bağlı Apps Script
 apps-script/Code.gs ayrı yardımcı alternatiftir. Doğrudan AI–Drive yöntemi için gerekmez. Yardımcıyı kullanmayı seçen kişi kendi özel CONFIG değerlerini girer ve Google izinlerini kendi ortamında onaylar; gerçek Apps Script testi ayrı statüdedir. Script'in eksikleri ana yöntem için kabul engeli değildir. Script ile kurulumda da aynı standart, gerçek kayıt doğrulaması, devir ve denetim komutu gereklidir.
+
+### Teknik günlük görünümü
+SCHEMAS.json technicalOpenView alanını uygula: Kayıtlar sekmesi 1. satırda 15 sütunlu kayıt başlıkları; Açık ve Hatalı sekmesi A1 açıklama, A2:O2 aynı başlıklar, A3 asıl filtre formülü. Bu sekme ayrı manuel kayıt sistemi değildir. Formülü kendi Sheets ortamında çalıştırarak açık/hatalı ve kapanmış komut örneklerini doğrula; formül sonucunu okuyamıyorsan kabulü açık tut. Mevcut formül ve geçmiş kayıtları koru.
