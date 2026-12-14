@@ -57,3 +57,5 @@ apps-script/Code.gs ayrı yardımcı alternatiftir. Doğrudan AI–Drive yöntem
 SCHEMAS.json technicalOpenView alanını uygula: Kayıtlar sekmesi 1. satırda 15 sütunlu kayıt başlıkları; Açık ve Hatalı sekmesi A1 açıklama, A2:O2 aynı başlıklar, A3 asıl filtre formülü. Bu sekme ayrı manuel kayıt sistemi değildir. Formülü kendi Sheets ortamında çalıştırarak açık/hatalı ve kapanmış komut örneklerini doğrula; formül sonucunu okuyamıyorsan kabulü açık tut. Mevcut formül ve geçmiş kayıtları koru.
 
 Teknik görünüm boş Kayıtlar durumunda hata vermemelidir. Güncel SCHEMAS.json formülündeki boş-kayıt korumasını kullan. Kontrollü testte önce boş görünüm, sonra açık/hatalı/sonradan kapanan/devredilen/kısmi kayıtlar, son olarak tüm kayıtlar kapanınca boş görünüm doğrulanır. Gerçek projede mevcut formülü otomatik değiştirme; önce fark ve etki kaydı.
+
+Vaka planı için templates/DAVAYA-OZEL-PLAN.md içindeki A–F alanlarının tamamını kullan; yalnız kısa plan başlığı yeterli değildir. Genel kaynak sınırı, vaka etiketi, kaynak/hedef sürüm izi ve çıktı metadata kurallarını ana plandan uygula. G0 kaynak/hedef kimliği ve yedi başlangıç kaydı dışında plan alanlarının aktarımını da doğrular.

@@ -4,3 +4,5 @@ Primary method: authorized AI directly creates and maintains native Google Drive
 - Technical log empty-record formula bug reproduced and corrected; native empty/mixed/closed tests passed. Optional Apps Script runtime remains separately unverified and is not a condition of the primary method.
 - Public regression: 25/25 Linux and 25/25 Windows after line-ending fix. Deterministic replay comparison is not actual model performance. Actual AI token, comparative error and latency benchmarks and full historical instruction crosswalk remain open. English translations of the nine principal operating documents are published, indexed and not independently certified. Native headers and identifiers remain Turkish.
 - No private case data or private source links published. No adoption or OpenAI acceptance claimed.
+
+Source-transfer follow-up: restored A–F case-plan structure and retained source, placement and linked-case details after comparing five prior method documents with v2.1. New template text has not yet undergone a fresh native installation. Full historical crosswalk remains open.

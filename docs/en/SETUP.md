@@ -59,3 +59,5 @@ apps-script/Code.gs is a separate optional helper. It is not required for the di
 ### Technical journal view
 Apply SCHEMAS.json technicalOpenView: Kayıtlar has 15 column headers on row 1; Açık ve Hatalı has an explanation in A1, same headers A2:O2 and the actual filter formula in A3. This is not a second manual ledger. Run the formula in your Sheets environment to verify open/error and closed examples; keep acceptance open if the result cannot be read. Preserve the existing formula and history.
 The technical view must not error when Kayıtlar is empty. Use the empty-record guard in the current SCHEMAS.json formula. Controlled tests verify the initial empty view, then open/error/later-closed/transferred/partial records, then an empty view after all records close. Do not automatically change the formula in a real project; first record the difference and impact.
+
+Use all A–F fields in templates/DAVAYA-OZEL-PLAN.md; a short plan title is insufficient. Apply source boundaries, case labels, source/target version trace and output metadata from the master plan. G0 verifies the transfer of plan fields as well as source/target identity and seven startup records.
