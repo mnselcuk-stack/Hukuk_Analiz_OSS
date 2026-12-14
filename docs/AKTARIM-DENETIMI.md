@@ -52,3 +52,5 @@ Kapsam: merkezî standart ailesi ve v2.1'de açıkça devralınan genel hüküml
 | v2.0 taslak ve somut dava sentezi | Kamu dağıtımında bağlayıcı değil | v2.1 üst standart; somut vaka çıktısı özel kalır |
 
 Eski v1.4 ana planı bu tur merkezî klasör listesindeki gerçek kimliğiyle yeniden açıldı ve 93 paragraf okundu. Önceki 404, dosya kimliğinin yanlış aktarılmasından kaynaklanıyordu; erişim engeli artık yok. Yeniden karşılaştırılan hükümler: kaynak izinleri, taşımama/yeniden adlandırmama, vaka manifestosu, rol ve görev, bağımsız oturum, önceki kabul, teslim ve A/B ayrımı. v2.1'in genel/özel ayrımı ve devralma tablosu yeniden kontrol edildi. Bu, belirtilen merkezî kaynak ailesinin üretici düzeyinde eşlemesidir; bütün geçmiş sohbetlerin/sonraki münferit talimatların envanteri veya bağımsız tarihsel kabul değildir.
+
+14.12.2026 iç kontrol: merkezî standart klasörü 16 öğe ile yeniden listelendi; yürürlükteki v2.1 ana planına erişim ve sentetik günlükte GK-7'ye kadar önceki kayıtlar doğrulandı. Önceki kaynak ailesi eşlemesi korunuyor; bütün tarihsel hükümlerin yeni satır bazlı denetimi veya bağımsız kabul değildir. Özel kayıt yayımlanmadı.
