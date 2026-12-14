@@ -11,3 +11,5 @@ Added reusable skill, bilingual entry points and English operational guide, a pu
 - Linked-case native setup, public fixture processing and persisted checkpoint continuation verified; fixed empty technical log formula after actual Sheets tests. Windows/Linux CI passed after line-ending fix.
 
 - Added optional offline scoring of observed paired model experiments and validation tests. No actual measured trial result is included. Pinned downloadable verified source snapshot; formal GitHub Release not created.
+
+- Prepared fixed v2.1-drive-rc2 prerelease publication with exact-revision Linux/Windows gating. See releases/v2.1-drive-rc2.md; GitHub Releases publication must be verified separately.

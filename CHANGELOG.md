@@ -14,3 +14,5 @@
 - Restored generic retained command rules and ran a native adaptation regression on both synthetic cases without new objects. Prior plan contents retained; independent acceptance remains open.
 
 - Added optional paired-trial scoring with strict missing-value, quality, failure and continuity checks. Actual model trials remain unmeasured.
+
+- Confirmed 78/78 cross-platform automated checks and prepared fixed, test-gated v2.1-drive-rc2 prerelease publication.

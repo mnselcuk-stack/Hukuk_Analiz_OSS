@@ -76,3 +76,5 @@ Run 49184600193 succeeded on both Linux and Windows. The old plan access issue w
 
 ## Optional observed-trial scoring utility
 12/12 synthetic unit checks passed in isolated JavaScript at packaging, covering paired deltas, missing values, failed and unpaired trials, producer-review exclusion, errors, continuity, duplicates, settings, denominator and cached tokens. Test numbers are fabricated solely for unit testing; no actual model performance result. Cross-platform execution of the new test entry point is pending CI.
+
+CI run 49185353657 completed successfully: 39/39 checks on Linux and 39/39 on Windows, including the 12 observed-trial scorer checks and the optional installer mock. This is 78/78 cross-platform automated checks, not actual model benchmark evidence. The dedicated prerelease workflow tests its own exact revision before publication.

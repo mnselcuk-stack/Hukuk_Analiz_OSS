@@ -1,0 +1,61 @@
+name: Publish v2.1-drive-rc2 prerelease
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'releases/v2.1-drive-rc2.md'
+permissions:
+  contents: read
+concurrency:
+  group: release-v2-1-drive-rc2
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'mnselcuk-stack/Hukuk_Analiz_OSS'
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/distribution-tests.mjs
+      - run: node tests/benchmark-scoring.mjs
+      - run: node tests/installer-mock.mjs
+  publish:
+    if: github.repository == 'mnselcuk-stack/Hukuk_Analiz_OSS' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish fixed prerelease without replacing any tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=v2.1-drive-rc2
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace it."
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag already exists; refusing to replace it."
+            exit 1
+          else
+            result=$?
+            if [ "$result" -ne 2 ]; then
+              echo "Could not verify tag absence."
+              exit "$result"
+            fi
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Hukuk Analiz OSS v2.1-drive-rc2" --notes-file releases/v2.1-drive-rc2.md
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,isPrerelease,targetCommitish,url
