@@ -73,3 +73,6 @@ All four native fixture source texts matched the published fixture. Reading ledg
 CI run 49184447291: synthetic (ubuntu-latest): 27 passed, 0 failed, success; synthetic (windows-latest): 27 passed, 0 failed, success.
 
 Run 49184600193 succeeded on both Linux and Windows. The old plan access issue was resolved by using the exact folder-listed identity; historical source mapping is documented separately from test results.
+
+## Optional observed-trial scoring utility
+12/12 synthetic unit checks passed in isolated JavaScript at packaging, covering paired deltas, missing values, failed and unpaired trials, producer-review exclusion, errors, continuity, duplicates, settings, denominator and cached tokens. Test numbers are fabricated solely for unit testing; no actual model performance result. Cross-platform execution of the new test entry point is pending CI.

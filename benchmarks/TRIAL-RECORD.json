@@ -19,5 +19,9 @@
   "elapsed_seconds": null,
   "tool_calls": null,
   "reviewer_result": null,
-  "limitations": []
+  "limitations": [],
+  "settings_id": null,
+  "evidence_id": null,
+  "outcome": null,
+  "review_type": null
 }

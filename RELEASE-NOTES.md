@@ -9,3 +9,5 @@ Main distribution is now the generalized Google Drive integrated case-analysis s
 Added reusable skill, bilingual entry points and English operational guide, a public fictional test corpus, optional offline validation and reproducible replay metrics, benchmark protocol and contribution governance. The native Drive workflow remains unchanged. Actual model comparisons remain pending.
 
 - Linked-case native setup, public fixture processing and persisted checkpoint continuation verified; fixed empty technical log formula after actual Sheets tests. Windows/Linux CI passed after line-ending fix.
+
+- Added optional offline scoring of observed paired model experiments and validation tests. No actual measured trial result is included. Pinned downloadable verified source snapshot; formal GitHub Release not created.

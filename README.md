@@ -30,3 +30,6 @@ Optional offline checklist: `node tools/drive-checklist.mjs plan DEMO CASE-A CAS
 [Offline tools and manifest format](tools/README.md).
 
 [İngilizce teknik doküman dizini / English operating-document index](docs/en/README.md).
+
+## Gerçek model deneyinin ölçüm aracı
+[Deney protokolü ve kayıt şeması](benchmarks/PROTOCOL.md), [isteğe bağlı ölçüm karşılaştırıcısı](tools/score-trials.mjs). Gerçek ölçüm kayıtlarını doğrular, eşleşmeyen/başarısız denemeleri saklar ve ölçülmeyen değerleri null bırakır. Asıl Drive kurulumu için gerekmez. [Doğrulanmış kaynak anlık görüntüsü (ZIP)](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/archive/eb71350d002baee115d10c8c3d086754787aa762.zip) önceki başarılı sürüme sabitlenmiştir.

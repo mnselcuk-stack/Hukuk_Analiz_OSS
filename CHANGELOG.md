@@ -12,3 +12,5 @@
 - Published English counterparts of the nine principal Turkish operating documents and a translation index; native keys unchanged.
 
 - Restored generic retained command rules and ran a native adaptation regression on both synthetic cases without new objects. Prior plan contents retained; independent acceptance remains open.
+
+- Added optional paired-trial scoring with strict missing-value, quality, failure and continuity checks. Actual model trials remain unmeasured.

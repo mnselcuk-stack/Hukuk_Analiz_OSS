@@ -21,5 +21,7 @@ jobs:
           node-version: '22'
       - name: Public source, layout and replay tests
         run: node tests/distribution-tests.mjs
+      - name: Optional benchmark record scoring tests
+        run: node tests/benchmark-scoring.mjs
       - name: Optional Apps Script mock tests
         run: node tests/installer-mock.mjs
