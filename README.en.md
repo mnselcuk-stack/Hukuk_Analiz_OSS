@@ -8,3 +8,5 @@ AI-executed, evidence-based case analysis and project management in authorized G
 [Prerelease notes](releases/v2.1-drive-rc2.md) · [GitHub Releases](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases). The fixed release workflow requires passing Windows and Linux tests and does not change Drive setup.
 
 Published prerelease: [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2). Subsequent optional-helper fixes on main are not part of that immutable source snapshot.
+
+[rc3 correction notes](releases/v2.1-drive-rc3.md). Verify publication in [GitHub Releases](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases); the rc2 tag remains unchanged.

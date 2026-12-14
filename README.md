@@ -37,4 +37,4 @@ Optional offline checklist: `node tools/drive-checklist.mjs plan DEMO CASE-A CAS
 ## Sürüm dağıtımı
 [v2.1-drive-rc2 ön sürüm notları](releases/v2.1-drive-rc2.md) · [GitHub Releases](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases). Ön sürüm yayımlama iş akışı yalnız sabit sürüm için ve her iki platformun testleri geçtikten sonra çalışır. Release sonucu GitHub üzerinden doğrulanır; normal Drive kurulumunu değiştirmez.
 
-Yayımlanan ön sürüm: [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2). Ana dalda sonradan yapılan yardımcı iyileştirmeleri bu sabit etiketin parçası değildir.
+Yayımlanan [rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2) etiketi korunmaktadır. [rc3 düzeltme sürümü notları](releases/v2.1-drive-rc3.md); gerçek yayın durumu [GitHub Releases](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases) üzerinden doğrulanır.

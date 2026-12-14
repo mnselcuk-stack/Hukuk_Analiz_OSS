@@ -13,3 +13,6 @@ Added reusable skill, bilingual entry points and English operational guide, a pu
 - Added optional offline scoring of observed paired model experiments and validation tests. No actual measured trial result is included. Pinned downloadable verified source snapshot; formal GitHub Release not created.
 
 - Prepared fixed v2.1-drive-rc2 prerelease publication with exact-revision Linux/Windows gating. See releases/v2.1-drive-rc2.md; GitHub Releases publication must be verified separately.
+
+## 2.1-drive-rc3
+rc2 was published successfully. This correction package includes optional-helper conformance fixes and verified 86/86 cross-platform regression. [Release notes](releases/v2.1-drive-rc3.md). Actual publication is verified in GitHub Releases. Primary workflow unchanged.

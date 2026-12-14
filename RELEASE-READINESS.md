@@ -1,18 +1,22 @@
 # Release readiness — current verified status
-Public Apache-2.0 distribution, primary native AI–Drive method; no mandatory Apps Script, CLI or Node dependency. Published prerelease [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2), exact revision d99ff2a24899bd62b3a697e958d1d514910c33e1, 14 December 2026; verified release workflow 49185684806 passed 39/39 on each OS.nk; A fixed v2.1-drive-rc2 prerelease publication workflow has been prepared; actual publication is verified separately via GitHub Releases. 
 
-| Area | Status |
+Primary method: authorized AI working directly with native Google Drive, Docs and Sheets. Public Apache-2.0. No mandatory Apps Script, CLI, Node or API key.
+
+Published [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2) at d99ff2a24899bd62b3a697e958d1d514910c33e1, release workflow 49185684806, 78/78 checks. The rc3 correction package is prepared for publication after exact-revision tests; check GitHub Releases for actual publication. Prior tag is immutable.
+
+| Area | Verified status |
 |---|---|
-| Native single-case and linked-case setup | Verified on synthetic Drive projects; 95 required linked objects and 67 sheet headers; targeted plan adaptation and full structural recheck completed |
-| Native source evidence | 4 physical / 3 unique / 12 lines; 9/9 persisted quotations, links and locations; three producer reports |
-| Persisted checkpoint | Same-session controlled record continuation verified; separate-session model trial not measured |
-| Technical journal | Actual Sheets empty, mixed and closed scenarios verified |
-| Automated regression | Verified CI run 49185353657 passed 39/39 checks per platform (78/78 combined); optional Apps Script mocked, actual runtime unverified |
-| Historical transfer | Bounded central-standard crosswalk documented; earlier v1.4 404 resolved; every historical individual instruction and independent certification not established |
-| Bilingual distribution | Nine core English counterparts and index published; independent translation review not performed |
-| Real model comparison | Protocol, record format and optional scoring utility; no observed comparative token, latency or error measurements |
-| Independent acceptance | User-copyable prompts delivered; reviewer result and owner approval remain open for synthetic project |
+| Native AI–Drive setup | Single and linked synthetic case setup, 95/95 required linked objects, 67/67 headers; existing-project adaptation and full structural recheck |
+| Native source evidence | Four physical sources, three canonical, 12/12 lines, 9/9 persisted quotes, links and locations; three producer reports |
+| Checkpoint | Controlled continuation in same session, not separate-session model evaluation |
+| Native technical journal | Calculated empty, mixed and closed views tested in actual Sheets |
+| Optional helper | Linked/single layout and formula write/readback in mock, legacy-root refusal; live Apps Script runtime unverified |
+| Automated regression | Run [49186395508](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49186395508), exact revision 51bcf6958c4292b17c346ca333805cc4c739e124, 43/43 Linux and 43/43 Windows |
+| Historical transfer | Bounded central-standard source crosswalk documented; all individual historical instructions not certified |
+| English documentation | Nine core counterparts and index; independent translation review not performed |
+| Real model comparison | Protocol, record format and scorer available; zero observed paired trials collected; actual tokens, latency and comparative factual error rate unknown |
+| Independent acceptance | Copyable setup/analysis audit commands delivered; no independent reviewer finding or owner acceptance |
 
-Distribution does not require running another AI or Apps Script. Actual independent case acceptance is a separate gate. No adoption, legal outcome or OpenAI program acceptance claimed. No private source links or genuine case data are intended in public distribution. Earlier test details and limitations remain in TEST-RESULTS.md and docs/AKTARIM-DENETIMI.md.
+The available native Drive connector cannot create or execute a Google Apps Script project. No independent model executor or actual token telemetry is available in the producer's current tool set. These are validation limits, not failures of the primary Drive installation. Do not report the optional live test, independent case acceptance or comparative performance as passed. Independent review is user-mediated by design and is not a distribution prerequisite.
 
-Post-release main-branch follow-up: optional Apps Script now follows the primary structural checklist for new single/linked projects, refuses a legacy differently named root, writes the technical-view formula and emits handoff drafts. Local mock 14/14 passed; actual runtime and personalized case verification remain open. Released rc2 tag unchanged.
+No legal outcome, adoption or OpenAI program acceptance claimed. See TEST-RESULTS.md and docs/AKTARIM-DENETIMI.md for evidence and limits. No private case/source records published.

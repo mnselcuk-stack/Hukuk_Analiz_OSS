@@ -80,3 +80,6 @@ Run 49184600193 succeeded on both Linux and Windows. The old plan access issue w
 CI run 49185353657 completed successfully: 39/39 checks on Linux and 39/39 on Windows, including the 12 observed-trial scorer checks and the optional installer mock. This is 78/78 cross-platform automated checks, not actual model benchmark evidence. The dedicated prerelease workflow tests its own exact revision before publication.
 
 Published rc2: exact revision d99ff2a24899bd62b3a697e958d1d514910c33e1; release run 49185684806 verified 78/78 checks and publication. 59/59 relative documentation links across 12 entry documents existed. Post-release main: optional helper conformance fixes checked in isolated JavaScript against independent expected layout, including single and linked cases, technical formula readback, common task seeds, legacy-root refusal and previous idempotency checks. 14/14 mock checks passed. Native Apps Script runtime not tested; CI pending. Primary Drive method unchanged.
+
+## Post-rc2 helper regression
+CI run 49186395508 on 51bcf6958c4292b17c346ca333805cc4c739e124: 43/43 Linux and 43/43 Windows, no failing checks. Includes 14 optional installer mock checks, 17 distribution/replay checks and 12 scoring checks per OS. No live Apps Script execution or real comparative model trial. The rc3 release workflow repeats tests on its exact source revision.

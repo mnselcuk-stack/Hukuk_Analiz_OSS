@@ -18,3 +18,7 @@
 - Confirmed 78/78 cross-platform automated checks and prepared fixed, test-gated v2.1-drive-rc2 prerelease publication.
 
 - Published v2.1-drive-rc2 after exact-revision tests; subsequent optional-helper structural and handoff alignment on main, live Apps Script unverified.
+
+## 2.1-drive-rc3 — correction package
+- Optional helper follows primary layout, writes technical view formula, seeds linked tasks and emits handoff drafts; preserves prior root and work.
+- Confirmed 86/86 CI checks on revision 51bcf6958c4292b17c346ca333805cc4c739e124. Live Apps Script, actual comparative measurements and independent acceptance remain unverified.
