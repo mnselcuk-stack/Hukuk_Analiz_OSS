@@ -8,3 +8,5 @@ Primary method: authorized AI directly creates and maintains native Google Drive
 Source-transfer follow-up: restored A–F case-plan structure and retained source, placement and linked-case details after comparing five prior method documents with v2.1. New template text has not yet undergone a fresh native installation. Full historical crosswalk remains open.
 
 Archived v3 command protocol and the v2.1 incorporation table reviewed; additional generic rules restored with case-specific claims excluded. Final historical completeness remains unverified.
+
+Native existing-project adaptation of the expanded case plan has now been exercised: both case plan IDs retained, six sections each, old contents retained and one adaptation marker each; master plan updated in place. Existing reports retained. Targeted repeat reconciliation passed. A full recursive recheck after adaptation was not completed because of the call limit. Model telemetry and comprehensive historical fidelity remain open.

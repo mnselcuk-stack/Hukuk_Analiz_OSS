@@ -10,3 +10,5 @@
 - Native linked-case fixture setup/reconciliation, records and reports, tested technical-log empty guard; successful Linux/Windows regression.
 
 - Published English counterparts of the nine principal Turkish operating documents and a translation index; native keys unchanged.
+
+- Restored generic retained command rules and ran a native adaptation regression on both synthetic cases without new objects. Prior plan contents retained; independent acceptance remains open.

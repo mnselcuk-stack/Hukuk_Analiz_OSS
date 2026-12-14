@@ -59,3 +59,6 @@ First run 49180918793: Linux 25/25 checks passed; Windows public distribution te
 - Follow-up GitHub Actions run 49180983262 completed successfully on Linux and Windows, 25/25 checks in each job (50/50 combined). Distinct from actual AI comparison; no real model token telemetry collected.
 
 After the expanded case template, run 49183017995 completed successfully: 25/25 checks on Ubuntu and 25/25 on Windows, no false checks. Historical fidelity is not established by these tests.
+
+## Expanded case plan — native adaptation follow-up
+Applied the expanded A–F case plan to both existing synthetic case documents and the new general provisions to the existing master plan in place. Readback preserved the prior content in each of the three documents. A repeat lookup found exactly one case plan with unchanged identity in each of the two plan folders (nine objects each); all six sections per case and exactly one adaptation marker per document were present. Three existing producer reports were read back with unchanged text lengths. Updated the central checkpoint. No new Drive objects were created. Full recursive second-pass verification hit the connector call limit; the previous 95-object structural verification remains distinct from this targeted adaptation regression. No independent acceptance is claimed.
