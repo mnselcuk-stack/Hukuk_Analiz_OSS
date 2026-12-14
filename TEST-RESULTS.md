@@ -83,3 +83,6 @@ Published rc2: exact revision d99ff2a24899bd62b3a697e958d1d514910c33e1; release 
 
 ## Post-rc2 helper regression
 CI run 49186395508 on 51bcf6958c4292b17c346ca333805cc4c739e124: 43/43 Linux and 43/43 Windows, no failing checks. Includes 14 optional installer mock checks, 17 distribution/replay checks and 12 scoring checks per OS. No live Apps Script execution or real comparative model trial. The rc3 release workflow repeats tests on its exact source revision.
+
+## rc3 publication and main regression / rc3 yayını ve sonraki regresyon
+2026-12-14: rc3 tag and published prerelease verified at 4f57e8a3ceee2bafab613af558339524d30cafd4. [Release workflow](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49186832307): Ubuntu verification, Windows verification and publish jobs succeeded. [Main CI](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49263394610) for c9bd7f151fd06ce76b4927792e7882b80d46f92a: both OS jobs and all three test steps succeeded. Exact counts for these runs not asserted without logs. No live model, independent review or live Apps Script evidence. / Gerçek model deneyi veya bağımsız kabul değildir.
