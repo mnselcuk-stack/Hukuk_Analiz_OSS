@@ -527,5 +527,30 @@
     "sourceSheet": "Kayıtlar",
     "sourceHeaderRow": 1,
     "frozenRows": 2
+  },
+  "compatibility": {
+    "trackingExtensions": {
+      "Okuma Kapsamı": [
+        "Kanonik belge ID",
+        "Asıl belge URL",
+        "OCR/metin URL",
+        "Doğrulanmış toplam sayfa/satır",
+        "Okunan aralık",
+        "Okunmayan aralık",
+        "OCR durumu",
+        "Okuma yöntemi",
+        "v2.1 okuma durumu",
+        "Değerlendirme durumu",
+        "Maddi bulgu / konum",
+        "Mali bulgu / konum",
+        "Hukuki bulgu / konum",
+        "Hipoteze etki (lehe/aleyhe/nötr)",
+        "Çelişki ve kaynak",
+        "Engel / denenen yol / sonraki işlem",
+        "Sahip ve erişim testi",
+        "Kanıt seviyesi"
+      ]
+    },
+    "policy": "Preserve existing validated extensions in place. The base schema is the default for new projects; use the extended scope ledger only where already used or justified by scope and owner decision. It does not replace the authoritative A:Z reading ledger. Other legacy variations require explicit mapping; never delete or overwrite historical columns to force an exact header match."
   }
 }

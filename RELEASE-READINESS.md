@@ -9,4 +9,6 @@ Source-transfer follow-up: restored A–F case-plan structure and retained sourc
 
 Archived v3 command protocol and the v2.1 incorporation table reviewed; additional generic rules restored with case-specific claims excluded. Final historical completeness remains unverified.
 
-Native existing-project adaptation of the expanded case plan has now been exercised: both case plan IDs retained, six sections each, old contents retained and one adaptation marker each; master plan updated in place. Existing reports retained. Targeted repeat reconciliation passed. A full recursive recheck after adaptation was not completed because of the call limit. Model telemetry and comprehensive historical fidelity remain open.
+Native existing-project adaptation of the expanded case plan has now been exercised: both case plan IDs retained, six sections each, old contents retained and one adaptation marker each; master plan updated in place. Existing reports retained. Targeted repeat reconciliation passed. A full recursive structural recheck after adaptation was subsequently completed in three batches: 95/95 required names, parents and native types verified; no duplicate or new object. Model telemetry and comprehensive historical fidelity remain open.
+
+Read-only schema comparison recovered an existing optional 18-field scope extension, preserving default 21-tab schema. Full historical instruction completeness and actual model telemetry remain open.

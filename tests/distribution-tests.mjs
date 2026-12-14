@@ -44,4 +44,8 @@ const sourceFilesMatch=fixture.sources.every(s=>readFileSync(new URL('../example
 checks.push({name:'public source files match fixture',ok:sourceFilesMatch});
 const tampered=JSON.parse(JSON.stringify(fixture));tampered.sources.find(s=>s.id==='DOC-B').lines[1]='CHANGED';
 checks.push({name:'changed source and unsupported numeric result rejected',ok:runBenchmark(tampered).checks.some(x=>!x.ok)});
+const extended=JSON.parse(JSON.stringify(observed));const extTracker=extended.find(o=>o.tabs?.["Okuma Kapsamı"]);extTracker.tabs["Okuma Kapsamı"].push(...spec.compatibility.trackingExtensions["Okuma Kapsamı"]);
+checks.push({name:"verified extended scope schema preserved",ok:verifyManifest(layout,extended).ok});
+extTracker.tabs["Okuma Kapsamı"][14]="WRONG";
+checks.push({name:"incorrect scope extension detected",ok:!verifyManifest(layout,extended).ok});
 const benchmark=runBenchmark(fixture);console.log(JSON.stringify({checks,benchmark},null,2));if([...checks,...benchmark.checks].some(x=>!x.ok))process.exitCode=1;
