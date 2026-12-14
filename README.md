@@ -1,4 +1,6 @@
 # Hukuk Analiz OSS — Bütünleşik Dava Analiz ve Yönetim Sistemi
+
+**[Proje internet sitesi ve sponsorluk](https://insaniseyler.com/hukuk-analiz.html)**
 **Google Drive üzerinde çalışan, yapay zekâ tarafından yürütülen, kaynak temelli ve denetlenebilir açık kaynak dava yönetimi standardı.** Çalışan özel v2.1 sisteminin genelleştirilmiş dağıtımıdır; gerçek dava ve özel kaynak kayıtları dağıtım dışıdır.
 
 ## Hemen başla / Getting started
