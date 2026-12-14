@@ -71,3 +71,5 @@ CI run 49184115437 completed after the schema compatibility change: 27/27 checks
 ## Native source-reference fidelity recheck
 All four native fixture source texts matched the published fixture. Reading ledger: 3 canonical documents, all 12 unique source lines recorded, 3 completed reading and assessment records. Each of the 9 persisted evidence rows was compared with the actual source: 9/9 exact quotes, 9/9 correct source document links, 9/9 exact line locations; all 7 required fixture references present. These are direct content checks, not an independent review or cross-model benchmark. Existing synthetic handoff was updated with current standard, formula verification, reconciliation and evidence results, then read back. No new objects. Actual model token counters are unavailable.
 CI run 49184447291: synthetic (ubuntu-latest): 27 passed, 0 failed, success; synthetic (windows-latest): 27 passed, 0 failed, success.
+
+Run 49184600193 succeeded on both Linux and Windows. The old plan access issue was resolved by using the exact folder-listed identity; historical source mapping is documented separately from test results.

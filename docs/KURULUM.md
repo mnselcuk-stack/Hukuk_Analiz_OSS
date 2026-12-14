@@ -71,3 +71,5 @@ Ayrıntılı künye, kapsam, nicel delil ve ilişkilerin kaydı ile alt belge/sa
 
 ### Eski yönetimsel kayıt kodları
 Yalnız yönetimsel EK-n öneklerini GK-n'ye dönüştür; sayı, geçmiş atıf bağı ve kaynak belge adlarını koru. Gerçek dilekçe eki EK-n ve ilgili kaynak atıfları kesinlikle değiştirilmez. İlave araştırma/içtihat notu İLAVE; dosya adı ILAVE. Mevcut aktif günlük, devir, takip/kütük yönetim referansları ve geri okuma çapalarını aynı kayıt sisteminde denetle. Belirsiz EK atfını otomatik değiştirme; önce türünü doğrula. G0 bu ayrımı da denetler. 
+
+Bağlantı doğrulaması: teslimdeki her gerçek plan, tablo, günlük ve kaynak bağlantısını ilgili nesnenin doğrulanmış kimliğiyle eşleştir. Yazılmış URL tek başına erişim kanıtı değildir. Özellikle vaka takip tablosunun kendi plan klasöründeki gerçek ID'si ile plan/devir bağlantısı eşleşmelidir. Hatalı yönetim bağlantısı aynı kayıt içinde düzeltilir, kaynak belge adı ve geçmiş atıf korunur. Kalıcı talimat ve BAŞLAT metinleri kullanılan her yetkili platformda ayrı ayrı kullanılabilir şekilde teslim edilir; aynı merkezi kayıtları işaret eder.

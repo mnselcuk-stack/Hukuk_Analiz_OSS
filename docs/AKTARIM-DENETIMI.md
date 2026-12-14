@@ -28,3 +28,27 @@ Ek denetim: bağlayıcı v2.1'in aktarılan hükümler tablosu ve arşiv v3-TEZ 
 Şema karşılaştırması: özgün v1.4 takip şablonunun 14 sekmesi ve iki güncel uygulamanın 21 temel sekmesi birinci satır düzeyinde karşılaştırıldı. Özgün şablonda 12/14, güncel bağlı dava uygulamasında 15/21, tek dava uygulamasında 13/21 başlık dizisi tam eşleşti. Diğer farklar başlık/tarih/vaka kodu, öncül ve dinamik vaka sütunları, GK/EK referans uyarlaması ve bir uygulamadaki 18 ek okuma kapsamı alanıdır. Sonuncusu doğrulanmış uyumluluk genişletmesi olarak eklendi; temel yeni kurulum değişmedi. Özel çalışma sekmeleri dava-özel kalır. Tam nesne yeniden kontrolü üç partide 33+31+31=95/95; yanlış tür, eksik ya da mükerrer zorunlu isim yok. Bu üretici iç denetimidir.
 
 Ek tarihsel karşılaştırma: güncel yeni dava kurulum komutu (25 paragraf), devam komutu (15), ilk okunacak kılavuz (52), kısa başlangıç komutu (12), WBS/kabul kataloğu (102) ve A–M veri sözlüğü (79) yeniden okundu; genel hükümler 285 paragraf kapsamında karşılaştırıldı. Birleşik M-2 kalite aktarımı, GK/EK/ILAVE dönüşümü, devam komutunda fiilî analiz ve WBS somut kabul ayrıntıları güçlendirildi. Üst v2.1 ile çelişen eski genel korpus G1 ve fiziksel kopyalama hükümleri geri getirilmedi. Eski ana planın yeniden açılması 404 verdi; geçmişte okunmuş olsa da bu tur yeniden doğrulanamadı. Bu kayıt kapsamlı kaynak aileleri karşılaştırmasıdır, bütün geçmiş sohbetler ve bağımsız tarihsel kabul sertifikası değildir.
+
+## Tarihsel kaynak → güncel hüküm eşlemesi (sınırlandırılmış iç denetim)
+Kapsam: merkezî standart ailesi ve v2.1'de açıkça devralınan genel hükümler. Somut dava verisi, karar, görev kuyruğu ve özel kaynak kimlikleri yayımlanmaz. Bu eşleme yeni bağlayıcı yönetim sistemi değildir; aktarım izidir.
+
+| Kaynak ailesi | Güncel karşılığı | Karar |
+|---|---|---|
+| v2.1 genel standart ve devralınan hükümler tablosu | ANA-PROJE-PLANI, KURULUM, KOMUTLAR, WBS-GATES | Genel hükümler esas; vaka-özel bölümler hariç |
+| v1.4 ana plan §2–9, §11 ve kurtarma eki | Ana plan, WBS, vaka planı ve kabul kayıtları | Genel hükümler korundu; eski kaynak sınırı, kopyalama ve G1 üst standarda göre değiştirildi |
+| 01 WBS 00–12/kabul kataloğu | WBS-GATES, ana plan | İş/girdi/çıktı/kabul, bağımlılık ve alt paketler |
+| 02 kaynak protokolü | Ana plan M-1/M-2, kaynak sınırı ve yerleşim | Tam kapsam, izin, ilgililik, kaynak izi; fiziksel kopyalama zorunlu değil |
+| 03 A–M kayıt sözlüğü | templates/KAYIT-VERI-SOZLUGU-A-M.md, SCHEMAS.json | Mevcut kütükler; paralel kayıt yok |
+| 04 açılış/kabul kontrolü | KURULUM, WBS-GATES, vaka planı ve ana plan | G0–G4/OG0–OG4, v2.1 öncelikli |
+| 05 kısa başlangıç komutu | KULLANICI-KOMUTLARI, KOMUTLAR | Yeni proje kullanımına uyarlanmış |
+| 06 takip şablonu | SCHEMAS.json ve CSV'ler | Temel sekmeler + güncel karar kütüğü; doğrulanmış genişletmeler korunur |
+| 07 dava planı şablonu | templates/DAVAYA-OZEL-PLAN.md | A–F alanları ve gerçek vaka kopyası |
+| 08 yerleşim denetimi | KURULUM, vaka planı ve ana plan | Yedi başlangıç kaydı, gerçek kimlik/konum/metadata |
+| 09 bağımsız ve ortak analiz | Ana plan M/O, WBS-GATES | Bağımsız vaka ve esaslı ortak katman, ayrı kapılar |
+| İlk okunacak kılavuz | README, devir protokolü | Yalnız yönlendirme; eski sürüm bağlayıcı değil |
+| Güncel yeni dava kurulum komutu | KURULUM, kullanıcı komutları ve M-2 kalite | GK/EK/ILAVE, kalite aktarımı, gerçek kurulum |
+| Mevcut projeyi devam ettirme komutu | KOMUTLAR, KURULUM | Önceki ilerleme korunur; fiilî analize devam |
+| Arşiv v3 komut standardı | Ana plan, KOMUTLAR, WBS-GATES | v2.1'de devralınan genel hükümler; eski dava teorisi/özel formül ve sabit görevler hariç |
+| v2.0 taslak ve somut dava sentezi | Kamu dağıtımında bağlayıcı değil | v2.1 üst standart; somut vaka çıktısı özel kalır |
+
+Eski v1.4 ana planı bu tur merkezî klasör listesindeki gerçek kimliğiyle yeniden açıldı ve 93 paragraf okundu. Önceki 404, dosya kimliğinin yanlış aktarılmasından kaynaklanıyordu; erişim engeli artık yok. Yeniden karşılaştırılan hükümler: kaynak izinleri, taşımama/yeniden adlandırmama, vaka manifestosu, rol ve görev, bağımsız oturum, önceki kabul, teslim ve A/B ayrımı. v2.1'in genel/özel ayrımı ve devralma tablosu yeniden kontrol edildi. Bu, belirtilen merkezî kaynak ailesinin üretici düzeyinde eşlemesidir; bütün geçmiş sohbetlerin/sonraki münferit talimatların envanteri veya bağımsız tarihsel kabul değildir.

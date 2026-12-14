@@ -74,3 +74,5 @@ Detailed bibliographic metadata, coverage, quantitative evidence and relationshi
 
 ### Legacy management record codes
 Convert only management EK-n prefixes to GK-n; retain numbers, historical reference links and source-document names. Never change actual petition annex EK-n references or source references. Additional research/case-law notes are İLAVE, file name ILAVE. Check the active journal, handoff, tracker/ledger management references and readback anchors within the same record system. Do not automatically change ambiguous EK references; verify type first. G0 checks this distinction.
+
+Link verification: match each actual plan, tracker, journal and source link in the handoff against verified object identity. A written URL alone does not prove access. In particular match the case tracker ID in its own plan folder to the plan/handoff link. Correct faulty management links in place; preserve source names and historical references. Deliver permanent instructions and BAŞLAT text usable separately on each authorized platform, pointing to the same central records.
