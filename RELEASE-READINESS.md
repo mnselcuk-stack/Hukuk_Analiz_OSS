@@ -1,8 +1,6 @@
 # Release status
 Primary method: authorized AI directly creates and maintains native Google Drive, Docs and Sheets. No Apps Script dependency.
-
-Real single-case structural setup and existing-object lookup rerun verified (18 Docs, 5 Sheets, 45 objects, 46 headers); handoff/audit prompts produced and read back. Technical open/error formula installed in native pilot, calculated output pending. Earlier limited two-case analysis pilot recorded. Full direct multi-case installation, full historical crosswalk and actual independent review remain open; G0/G4 not accepted. Optional Apps Script is a separate convenience helper; its earlier 10/10 mock result does not prove real runtime and is not a condition of the primary method. Its technical open-view alignment must be completed by the authorized AI using the public schema. No private data published.
-
-Public distribution rc2 preparation adds repo skill, English user guide, synthetic source corpus and expected results, offline layout/manifest validator, replay benchmark protocol and governance templates. Actual model comparison and token usage remain unmeasured; full native multi-case conformance and historical crosswalk remain open. Release notes and issue templates do not establish adoption or ongoing external contributions.
-
-Latest deterministic checks: 15/15 passed in isolated JavaScript, including tampered source detection. Live model benchmark is separate.
+- Native single-case and linked two-case structural setup and lookup reconciliation verified. Linked example: 95 required objects, 31 nonempty Docs, 6 Sheets, 67 headers. Four fixture source documents, 3 unique / 12 lines, nine evidence records and three producer reports. In-session persisted-record continuation verified. Handoff and user-copyable independent audit prompts produced; actual independent reviewer findings and user acceptance still open.
+- Technical log empty-record formula bug reproduced and corrected; native empty/mixed/closed tests passed. Optional Apps Script runtime remains separately unverified and is not a condition of the primary method.
+- Public regression: 25/25 Linux and 25/25 Windows after line-ending fix. Deterministic replay comparison is not actual model performance. Actual AI token, comparative error and latency benchmarks and full historical instruction crosswalk remain open. English operational guide is present; full document-by-document translation not certified.
+- No private case data or private source links published. No adoption or OpenAI acceptance claimed.

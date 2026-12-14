@@ -5,3 +5,6 @@
 - Added contribution and issue templates. No actual AI token benchmark or independent acceptance claimed.
 ## 2.1-drive-rc1
 - Initial generalized standard, schemas and optional installer; real single-case connector setup/reconciliation and limited synthetic analysis recorded separately.
+
+### rc2 native verification follow-up
+- Native linked-case fixture setup/reconciliation, records and reports, tested technical-log empty guard; successful Linux/Windows regression.
