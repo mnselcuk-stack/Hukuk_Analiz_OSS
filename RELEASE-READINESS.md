@@ -14,3 +14,5 @@ Native existing-project adaptation of the expanded case plan has now been exerci
 Read-only schema comparison recovered an existing optional 18-field scope extension, preserving default 21-tab schema. Full historical instruction completeness and actual model telemetry remain open.
 
 Further alignment of the current setup command, earlier continuation/start commands, WBS catalog and A–M dictionary completed. Combined M-2 quality transfer and management-code migration explicitly checked at G0. Historical source access limit: earlier v1.4 master plan returned 404 on current re-open. 54/54 CI checks passed on the previous schema compatibility revision. Actual cross-model/token evaluation and independent case acceptance remain separate, not mandatory for public distribution.
+
+Native evidence recheck passed: 12/12 unique lines; 9/9 persisted quotes, source links and line locations. Updated user-mediated independent review package read back; no independent reviewer result asserted. Latest verified content-alignment CI run 49184447291 successful.
