@@ -22,3 +22,8 @@
 ## 2.1-drive-rc3 — correction package
 - Optional helper follows primary layout, writes technical view formula, seeds linked tasks and emits handoff drafts; preserves prior root and work.
 - Confirmed 86/86 CI checks on revision 51bcf6958c4292b17c346ca333805cc4c739e124. Live Apps Script, actual comparative measurements and independent acceptance remain unverified.
+
+## Post-rc3 / rc3 sonrası
+- Verified rc3 published at 4f57e8a3ceee2bafab613af558339524d30cafd4; [release workflow](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49186832307) succeeded. Updated main documentation and download links; prior tags unchanged.
+- Public website linked in FUNDING.yml; [CI](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/actions/runs/49263394610) passed on both OSs. Sponsors profile approval separate.
+- Gerçek model ölçümleri ve bağımsız kabul açık.
