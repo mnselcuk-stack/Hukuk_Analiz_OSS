@@ -39,7 +39,7 @@ Başlangıç M-1–M-8: BAŞLAMADI; vaka WBS durumu BAŞLAMADI. Gerçekleşme ke
 
 ## D. Vaka kabul kapıları
 G0 [AÇIK]: gerçek vaka kimliği ve kişiselleştirilmiş plan, berat, yedi başlangıç kaydı, yerleşim ve yöntem kopyalarının kaynak/hedef izleri, gerçek kaynak/çıktı bağlantıları, erişim/yazma testleri, bağımsız kontrol ve kullanıcı kabulü.
-G1 [AÇIK]: izinli vaka kaynakları ve usul ara kabulü; ilgili/ilgisiz, okunamayan ve kalan kapsam ayrı. G1 bütün korpusun tamamlandığı anlamına gelmez; nihai tam kapsam G3'te.
+G1 [AÇIK]: dava dosyası evrakının ve sonuca etkili raporların tamamı sayfa/birim bazında TAM; izinli vaka kaynakları ve usul ara kabulü; ilgili/ilgisiz, okunamayan ve kalan kapsam ayrı. G1 bütün korpusun tamamlandığı anlamına gelmez; nihai tam kapsam G3'te.
 G2 [AÇIK]: bütün esaslı maddi iddia/savunma, kimlik, rapor, teknik/mali hesap ve illiyetin belgeye dayalı doğrulaması; belirsizlikler açık.
 G3 [AÇIK]: bilinen benzersiz kaynakların %100 tam okuma ve değerlendirmesi; yeniden üretilebilir hesap, tek sayım, resmî norm/içtihat tam metni, güçlü lehe/aleyhe tez, süre/usul/masraf riski, bağımsız kontrol ve proje sahibi onayı. Kritik açık varken kapanmaz.
 G4 [AÇIK]: vaka nihai raporu, bağımsız denetim, istisna, sürüm/teslim manifestosu, proje sahibi kabulü. G/OG ve diğer vaka kabulleri birbirine otomatik yansımaz.

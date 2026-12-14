@@ -41,7 +41,7 @@ Initial M-1–M-8: BAŞLAMADI; case WBS BAŞLAMADI. Enter execution in own track
 
 ## D. Case acceptance gates
 G0 [AÇIK]: actual case identity and personalized plan, charter, seven startup records, placement and source/target trace of method copies, actual source/output links, read/write tests, independent control and user acceptance.
-G1 [AÇIK]: permitted case sources and interim procedure acceptance; separate relevant/irrelevant, unreadable and remaining scope. G1 does not mean the whole corpus is complete; final full scope is G3.
+G1 [AÇIK]: all case-file documents and outcome-material reports TAM by page/unit; permitted case sources and interim procedure acceptance; separate relevant/irrelevant, unreadable and remaining scope. G1 does not mean the whole corpus is complete; final full scope is G3.
 G2 [AÇIK]: document-grounded verification of material claims/defense, identity, reports, technical/financial calculation and causation; uncertainties open.
 G3 [AÇIK]: 100% complete reading and evaluation of known unique sources, reproducible calculations, single count, official full-text law/case law, strong favorable/adverse arguments, deadline/procedural/cost risks, independent control and owner approval. No closure with critical gaps.
 G4 [AÇIK]: final case report, independent review, exceptions, version/delivery manifest and owner acceptance. G/OG and other case approvals do not automatically propagate.
