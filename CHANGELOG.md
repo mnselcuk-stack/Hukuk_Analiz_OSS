@@ -8,3 +8,5 @@
 
 ### rc2 native verification follow-up
 - Native linked-case fixture setup/reconciliation, records and reports, tested technical-log empty guard; successful Linux/Windows regression.
+
+- Published English counterparts of the nine principal Turkish operating documents and a translation index; native keys unchanged.

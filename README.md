@@ -28,3 +28,5 @@ Apache-2.0. Use only authorized private sources. Never publish actual case conte
 Optional offline checklist: `node tools/drive-checklist.mjs plan DEMO CASE-A CASE-B`. Run `node tests/distribution-tests.mjs` for deterministic regression. These utilities do not contact Drive, grant access or replace AI–Drive installation. Real model tokens and comparative AI accuracy have not yet been measured.
 
 [Offline tools and manifest format](tools/README.md).
+
+[İngilizce teknik doküman dizini / English operating-document index](docs/en/README.md).
