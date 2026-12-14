@@ -16,7 +16,7 @@ Kaynak haritası: [KAYNAK HARİTASI]
 Aktif günlük: [GÜNLÜK]
 Takip: [TAKİP]
 Diğer kayıt ve vaka bağlantıları: [KAYIT DİZİNİ]
-Bu projeyi yeniden kurma; mevcut kayıtları değiştirme. Ana standardı ve kaynak kapsamını açıp gerçek vaka kimliği, zorunlu klasörler, belge adları/türleri, sekme/sütunlar, yedi vaka başlangıç kaydı, WBS/kapılar, tek kayıt sistemi, önceki işlerin korunması, mükerrerler, kaynak erişimi, kendi fiilî yazma yetkisi, acil görevler, iki yönlendirme belgesi ve BAŞLAT metnini kontrol et. Yazma yetkisi testi yalnız izinli denetim test nesnesinde; üretici kayıtlarına müdahale etme. Sonuç UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL; her bulguya kaynak, önem, etki ve düzeltme ekle. Erişemediğin/yapmadığın işi açık bırak. Kullanıcıya raporu ver.
+Bu projeyi yeniden kurma; mevcut kayıtları değiştirme. Ana standardı ve kaynak kapsamını açıp gerçek vaka kimliği, zorunlu klasörler, belge adları/türleri, sekme/sütunlar, yedi vaka başlangıç kaydı, WBS/kapılar, tek kayıt sistemi, önceki işlerin korunması, mükerrerler, kaynak erişimi, kendi fiilî yazma yetkisi, acil görevler, iki yönlendirme belgesi ve BAŞLAT metnini kontrol et. M-2 kalite hükümlerinin ana/vaka planı, A:Z kayıt alanları, kalıcı talimat ve BAŞLAT/DEVAM'a aktarımını; GK/EK/ILAVE ayrımını ve eski atıfların korunmasını G0 kapsamında denetle. Yazma yetkisi testi yalnız izinli denetim test nesnesinde; üretici kayıtlarına müdahale etme. Sonuç UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL; her bulguya kaynak, önem, etki ve düzeltme ekle. Erişemediğin/yapmadığın işi açık bırak. Kullanıcıya raporu ver.
 
 ## 3. Kalıcı proje talimatı (her yetkili AI için)
 00 ve 01 yönlendirme belgelerini, ana planı, tek aktif günlük GÜNCEL NOKTA'yı, karar ve görev kuyruğunu oku. Aynı özel Drive kayıtlarını kullan. BAŞLAT/DEVAM/DURUM/TARA/KONTROL komutlarını ana standarda göre fiilen yürüt. Kullanıcıdan önceki sohbeti/devir metnini tekrar isteme. Gerçek işlem ve kaynak kanıtı olmadan tamamlandı deme. Tek yazıcı, kaynak bütünlüğü, gizlilik ve kullanıcı karar yetkisi korunur.
@@ -24,12 +24,12 @@ Bu projeyi yeniden kurma; mevcut kayıtları değiştirme. Ana standardı ve kay
 ## 4. İlk BAŞLAT
 BAŞLAT [PROJE]
 [ANA PLAN] [GÜNCEL DEVİR] [AKTİF GÜNLÜK] [TAKİP] [KAYNAK HARİTASI]
-Bildirilen kaynak kapsamı üzerinden ana standarda uygun çalış. Acil hattı kontrol et; açık ilk erişilebilir görevden başla, somut çıktı üret ve ortak kayıtlara geri okunabilir biçimde yaz. Mevcut doğrulanmış işi tekrarlama.
+Bildirilen kaynak kapsamı üzerinden ana standarda uygun çalış. Acil hattı kontrol et; açık ilk erişilebilir görevden başla, somut çıktı üret ve ortak kayıtlara geri okunabilir biçimde yaz. Mevcut doğrulanmış işi tekrarlama. M-2 birleşik kalite eşiği bağlayıcıdır; tam okuma ve özet yeterliliği ayrı kontrol edilir.
 
 ## 5. Yeni sohbet / devam
 DEVAM [PROJE]
 [ÖZEL PROJE KÖKÜ]
-Merkezi güncel kayıtlardan son doğrulanmış kontrol noktasını bul. Önce acil hat, sonra erişilebilir açık iş. Diğer sistemin çalışmasına bağımlı olma. Kullanıcıdan eski sohbet veya sonraki görev isteme.
+Merkezi güncel kayıtlardan son doğrulanmış kontrol noktasını bul. Önce acil hat, sonra erişilebilir açık iş. Diğer sistemin çalışmasına bağımlı olma. Kullanıcıdan eski sohbet veya sonraki görev isteme. Uyarlama gerekiyorsa mevcut kayıtları koruyarak tamamla ve açık erişilebilir gerçek analiz işine geç; M-2 kalite standardını uygula.
 
 ## 6. Analiz için bağımsız KONTROL
 KONTROL [PROJE] — BAĞIMSIZ DENETİM

@@ -18,7 +18,7 @@ Source map: [KAYNAK HARİTASI]
 Active journal: [GÜNLÜK]
 Tracker: [TAKİP]
 Other record and case links: [KAYIT DİZİNİ]
-Do not reinstall this project or alter existing records. Open the main standard and source scope and verify actual case identity, required folders, document names/types, tabs/columns, seven startup records, WBS/gates, single record system, preservation of previous work, duplicates, source access, your own actual write permissions, urgent tasks, two handoff files and BAŞLAT text. Test write permission only on an authorized audit test object; do not interfere with producer records. Report UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL (compliant/conditionally compliant/noncompliant), adding source, severity, impact and correction for every finding. Leave inaccessible/unperformed work open. Give the report to the user.
+Do not reinstall this project or alter existing records. Open the main standard and source scope and verify actual case identity, required folders, document names/types, tabs/columns, seven startup records, WBS/gates, single record system, preservation of previous work, duplicates, source access, your own actual write permissions, urgent tasks, two handoff files and BAŞLAT text. At G0 check transfer of M-2 quality into master/case plans, A:Z fields, permanent instruction and BAŞLAT/DEVAM; check GK/EK/ILAVE separation and retention of historical references. Test write permission only on an authorized audit test object; do not interfere with producer records. Report UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL (compliant/conditionally compliant/noncompliant), adding source, severity, impact and correction for every finding. Leave inaccessible/unperformed work open. Give the report to the user.
 
 ## 3. Permanent project instructions (for every authorized AI)
 Read handoff files 00 and 01, main plan, GÜNCEL NOKTA in the single active journal, decisions and task queue. Use the same private Drive records. Actually execute BAŞLAT/DEVAM/DURUM/TARA/KONTROL in accordance with the main standard. Do not ask the user for earlier chat or handoff again. Do not claim completion without actual operations and source evidence. Preserve single-writer rules, source integrity, privacy and user decision authority.
@@ -26,12 +26,12 @@ Read handoff files 00 and 01, main plan, GÜNCEL NOKTA in the single active jour
 ## 4. First BAŞLAT
 BAŞLAT [PROJE]
 [ANA PLAN] [GÜNCEL DEVİR] [AKTİF GÜNLÜK] [TAKİP] [KAYNAK HARİTASI]
-Work according to the main standard within the reported source scope. Check the urgent workstream; start the first accessible open task, produce a concrete output and write it to shared records in a form that can be read back. Do not repeat verified work.
+Work according to the main standard within the reported source scope. Check the urgent workstream; start the first accessible open task, produce a concrete output and write it to shared records in a form that can be read back. Do not repeat verified work. The combined M-2 quality threshold is binding; check full reading and summary adequacy separately.
 
 ## 5. New conversation / continuation
 DEVAM [PROJE]
 [ÖZEL PROJE KÖKÜ]
-Find the last verified checkpoint in the central current records. Urgent workstream first, then accessible open work. Do not depend on the other system operating. Do not request previous chats or the next task from the user.
+Find the last verified checkpoint in the central current records. Urgent workstream first, then accessible open work. Do not depend on the other system operating. Do not request previous chats or the next task from the user. If adaptation is necessary, preserve existing records, complete it and proceed to accessible substantive analysis under the M-2 quality standard.
 
 ## 6. Independent analysis KONTROL
 KONTROL [PROJE] — BAĞIMSIZ DENETİM

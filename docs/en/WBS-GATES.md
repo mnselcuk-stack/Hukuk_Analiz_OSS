@@ -89,3 +89,14 @@ O-07: Common strategy and case effects
 O-08: Independent cross-case review and common report
 
 Common finding → affected case → case output and reverse linking are mandatory. The common layer does not replace independent case WBS packages.
+
+## Concrete package acceptance details
+- WBS-02: separate decision, dispatch, UETS delivery, legal service, awareness and payment dates; no definitive deadline without confirmed service.
+- WBS-03: matrix includes every material party claim, court request, response and filed/unfiled evidence; explain unanswered items, do not assume an undated latest version.
+- WBS-04: do not disregard authority-confirmed transfer/identity links without contrary evidence; record name, identity and period discrepancies.
+- WBS-06: internal consistency of one party's tables is not independent evidence; show source links and failed matches for critical matches.
+- WBS-08: code uncertainty, supported adverse fact and alternative legal interpretation separately.
+- WBS-09: each material finding traceable to precise source, with counter-defense and limitations. G3 main analysis and G4 delivery acceptance distinct; no promise of winning.
+- WBS-11/12: actual review scope, producer/reviewer roles, critical gaps, correction and retest; accessible output in correct case folder with version/source trace.
+- Each subtask includes source, concrete output, finish criterion, owner, status, verification result/date and reopening condition. Limited output, WBS acceptance, G/OG and court decision are distinct. Absence of external documents does not prove a fact or entitlement; independent available work continues. Ask a concrete owner question once under the same ID and record yes/no answer. Unassigned RACI roles remain ATANMADI; a report does not confer legal representation.
+Binding v2.1 interim G1, full G3 and original-source links replace earlier full-corpus G1 and physical-copy rules.

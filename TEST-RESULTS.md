@@ -65,3 +65,5 @@ Applied the expanded A–F case plan to both existing synthetic case documents a
 
 ## Full native post-adaptation reconciliation
 All 95 required objects rechecked in 23 parent listings across three batches: 33 central/common + 31 per case. Each required name matched exactly once and the native type matched. No new objects created. This closes the prior connector call-limit interruption for structural reconciliation. CI run 49183648540 also passed 25/25 checks on each OS. Known 18-field scope-ledger extension preserved as an optional compatibility schema; isolated JS checked base/extended/rejected incorrect extension (3/3); new CI pending.
+
+CI run 49184115437 completed after the schema compatibility change: 27/27 checks on Linux and 27/27 on Windows. The new documentation alignment is separately subject to CI.

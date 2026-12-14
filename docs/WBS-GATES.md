@@ -87,3 +87,14 @@ O-07: Ortak strateji ve dava etkileri
 O-08: Bağımsız çapraz denetim ve ortak rapor
 
 Ortak bulgu → etkilenen vaka → vaka çıktısı ve ters bağlantı zorunlu. Ortak katman bağımsız dava WBS'lerinin yerine geçmez.
+
+## Somut paket kabul ayrıntıları
+- WBS-02: karar, gönderim, UETS teslimi, hukuken tebliğ, öğrenme ve ödeme tarihlerini ayrı tut; kesin tebliğ kanıtı yoksa süreyi kesin hesaplanmış gösterme.
+- WBS-03: her esaslı taraf iddiası, mahkeme istemi, cevap ve sunulmuş/sunulmamış delil matriste; cevaplanmayanı açıkla, tarihsiz son sürüm varsayma.
+- WBS-04: kurum tarafından doğrulanmış devir/kimlik bağlantısını aksine delil olmadan yok sayma; unvan, kimlik ve dönem farklarını açık tut.
+- WBS-06: tek tarafın kendi tabloları arasındaki tutarlılık bağımsız delil değildir; kritik eşleşmede kaynak bağı ve başarısız eşleşmeler gösterilir.
+- WBS-08: belirsizlik, desteklenmiş aleyhe olgu ve alternatif hukuk yorumu ayrı kodlanır.
+- WBS-09: her önemli tespit kesin kaynak konumuyla izlenir; karşı savunma ve sınırlar dahil. G3 ana analiz kabulü ve G4 teslim kabulü ayrı; kesin kazanım vaadi yok.
+- WBS-11/12: denetimin gerçek kapsamı, üretici/denetçi rolleri, kritik açıklar, düzeltme ve tekrar test; doğru vaka klasöründe erişilebilir çıktı ve sürüm/kaynak izi.
+- Alt görevde kaynak, somut çıktı, bitiş ölçütü, sorumlu, durum, kontrol sonucu/tarih ve yeniden açma koşulu bulunur. Sınırlı çıktı, WBS kabulü, G/OG ve mahkeme kararı ayrıdır. Dış belge yokluğu olguyu veya hakkı ispatlamaz; mevcut kaynaklarla bağımsız iş sürer. Somut kullanıcı sorusu aynı ID ile bir kez sorulur ve var/yok yanıtı işlenir. RACI rolü atanmadıysa ATANMADI; rapor hukuki temsil yetkisi değildir.
+Eski G1 tam genel korpus ve fiziksel kopyalama hükümleri yerine bağlayıcı v2.1'deki G1 ara kabul, G3 tam kapsam ve özgün kaynak bağlantısı geçerlidir.
