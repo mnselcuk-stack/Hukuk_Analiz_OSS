@@ -1,0 +1,61 @@
+> English translation of the corresponding Turkish public operating document. Native names, command tokens and schema identifiers are retained; the Turkish source is authoritative in case of ambiguity. Translation has not been independently reviewed.
+
+# KURULUM — AI using a Google Drive connection
+This is the primary setup method of the existing system. GitHub is the distribution source; the user's private Google Drive is the work environment; an authorized AI is the executor. Apps Script, code execution and private API keys are not mandatory.
+
+## The user's single initial command
+```
+KURULUM
+Open-source standard: https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS
+Short project name: [PROJE]
+Permitted case-folder link(s): [ÖZEL DRIVE BAĞLANTILARI]
+```
+The user provides the short name and links in a private conversation. Sources and working records must not be transferred to public GitHub. GPT/Claude or an equivalent executor must have actual Drive, Docs and Sheets read/write tools. With read-only permissions, do not claim installation; report missing authority. An executor with the connection does not offload setup work to the user.
+
+## Binding execution sequence
+1. Actually read ANA-PROJE-PLANI-v2.1, WBS-GATES, KOMUTLAR, KURULUM and all relevant templates from GitHub. Apply the general standard in full; do not record personal facts, claims or theories before verification. Verify case identity, authorized roots and current access. Keep sources private.
+2. Search the user's Dava Analiz area for the same case and earlier project records. If present, audit, adapt and complete omissions; preserve files, approvals, reading and calculations. Do not create duplicate projects, active journals or trackers. Do not delete/move incompatible old records; make a reasoned ARŞİV redirect and RAID entry. Report inability to locate the root safely rather than guess.
+3. For a new project use real Drive folders at Dava Analiz/gpt-N (single case) or Dava Analiz/gpt-N-M (linked cases). Determine the short project name with the user. For a single case place the case tree at the project root, for multiple cases under DAVALAR/gpt-N, DAVALAR/gpt-M. Shared legislation/case law is maintained once in Dava Analiz/_ORTAK/MEVZUAT and ICTIHAT.
+4. Create the required records below as real Google Docs and Sheets; Markdown-only output, file lists or folders are insufficient. Before each step, look for an existing file of the same name and type; read existing records before writing. Read back file identity, actual parent, type and content headers.
+5. Write permitted source families and root links in Kaynak and the source map. UYAP/OCR/GİB/CİMER/UETS and other relevant authorized sources; add new sources to the existing system. Read at original locations, with no routine physical copying. Report scope to the user; sending the supplied BAŞLAT text accepts the reported initial scope. Keep inaccessible source records open.
+6. Record WBS 00–12, separate G0–G4 and M-1–M-8 tasks; for linked cases also O-00–O-08, OG0–OG4 and M-3/O…M-7/O substeps. Do not mark unperformed work complete. Identify urgent deadlines and record unverified deadlines as open tasks.
+7. Actually test read/write authority in your session; read created records back. Do not verify authority on another platform's behalf. Report duplicate or contradictory records explicitly; do not delete prior work. G0 remains open until independent review and user acceptance.
+8. Give the user actual links, scope, access/write/readback results, open issues, two project handoff files, permanent instructions, ready BAŞLAT text and an independent KURULUM audit command to paste into another authorized AI. Automatically running another AI is not required. Generating an audit command is not actual independent review. The user returns the audit result; the executor fixes omissions.
+
+## Required central record set
+Keep native Turkish names and identifiers unchanged.
+| Location | Name | Type/content |
+|---|---|---|
+| Root | 00-ANA-PROJE-PLANI-v2.1__PROJE__BUTUNLESIK-DAVA-YONETIMI | Google Doc; general standard, unverified case fields |
+| Root | 00-ONCE-BUNU-OKU__DAVALAR__DEVIR-VE-CALISMA-PROTOKOLU | Google Doc; record links and work sequence |
+| Root | 00-PROJE__BAGIMSIZ-ORTAK-TAKIP-v1.4 | Google Sheet; SCHEMAS.json tracking tabs; case-effect columns use new case codes |
+| Root | PROJE-OKUMA-KUTUGU-v1 | Google Sheet, Untitled, A:Z; single reading and evaluation record |
+| Root | PROJE-TEZ-KANIT-TABLOSU-v1 | Google Sheet; general evidence fields; special calculations only with approved hypothesis |
+| Root | PROJE-ORTAK-KANIT-DOSYASI-v1 | Google Doc |
+| Günlük/ | PROJE-AKTIF-ISLEM-GUNLUGU-v1 | Google Doc; GÜNCEL NOKTA, GK-n, executor and readback anchor |
+| Günlük/ | PROJE Teknik İşlem Günlüğü | Google Sheet; Açık ve Hatalı, Kayıtlar; 15 technical fields and open/error command view |
+| Root | 00-OCR-TEK-KAYNAK__PROJE__KAYNAK-HARITASI-VE-OKUMA-DURUMU | Google Doc |
+| Root | ocr/UYAP, GİB, UETS, CİMER | Folders; use original source links; may remain empty |
+| Root (linked cases) | ORTAK-STRATEJI-VE-CAPRAZ-ANALIZ | SCHEMAS.json commonDirectories; separate common substantive analysis |
+Schema source: templates/SCHEMAS.json and matching CSVs. Twenty core tracking tabs and the later adopted Karar ve Sunulmuş Beyan Kütüğü; no special analysis tabs without approval. Initial rows must contain actual source, task, status and gate records. When genuine case content is absent, mark DOĞRULANMADI.
+
+## Independent record set per case
+The 00–10 and ocr tree in SCHEMAS.json caseDirectories. Seven startup records per case:
+(1) Completed nonpersonal case-plan template under 00-DAVAYA-OZEL-ANA-PROJE-PLANI, plus concrete copies of the effective method documents 00,01,02,03,04,08,09.
+(2) 00-ONCE-BUNU-OKU/GUNCEL-DURUM: charter, effective version, last cursor and open tasks.
+(3) 01-PROJE-YONETIMI/WBS-00-12 BASLANGIC-YERLESIM-KAYDI.
+(4) 02-KAYNAK-KUTUGU/TEK-OCR-KAPSAM-VE-ACIK-ISTISNALAR.
+(5) 08-KALITE-RISK-KABUL/G0-G4-RISK-ISTISNA-KABUL.
+(6) 10-KAYNAK-REFERANSLARI/KAYNAK-HEDEF-YERLESIM-MANIFESTOSU.
+(7) A separate case-tracking Google Sheet in the plan folder.
+Do not put fabricated reports in 03–07 or 09 before analysis. Store each concrete output in the actual case folder; common outputs in the common area. Use template contents as given; fill special fields from sources.
+
+## Handoff and independent control
+Generate and deliver two Markdown handoff files (00-PROJE-BUTUNLESIK-DAVA-YONETIMI-GPT-CLAUDE-ORTAK-CALISMA-SISTEMI.md and 01-DEVIR-KAYDI-GUNCEL.md) from templates/ai using actual private record links. Only these two files and permanent instructions are placed in the platform project area. Provide BAŞLAT and KONTROL texts ready for use. An independent reviewer opens the same Drive records, does not reinstall or change the executor's records; reports UYGUN/ŞARTLI UYGUN/UYGUN DEĞİL (compliant/conditionally compliant/noncompliant), source basis, severity and correction. Templates: docs/KULLANICI-KOMUTLARI.md.
+
+## Optional Apps Script
+apps-script/Code.gs is a separate optional helper. It is not required for the direct AI–Drive method. Users choosing it enter their own private CONFIG values and approve Google permissions in their own environment; actual Apps Script testing has separate status. Helper omissions are not acceptance blockers for the primary method. Script setup also requires the same standard, actual record verification, handoff and audit command.
+
+### Technical journal view
+Apply SCHEMAS.json technicalOpenView: Kayıtlar has 15 column headers on row 1; Açık ve Hatalı has an explanation in A1, same headers A2:O2 and the actual filter formula in A3. This is not a second manual ledger. Run the formula in your Sheets environment to verify open/error and closed examples; keep acceptance open if the result cannot be read. Preserve the existing formula and history.
+The technical view must not error when Kayıtlar is empty. Use the empty-record guard in the current SCHEMAS.json formula. Controlled tests verify the initial empty view, then open/error/later-closed/transferred/partial records, then an empty view after all records close. Do not automatically change the formula in a real project; first record the difference and impact.
