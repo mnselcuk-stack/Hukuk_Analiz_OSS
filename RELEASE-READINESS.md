@@ -1,5 +1,5 @@
 # Release readiness — current verified status
-Public Apache-2.0 distribution, primary native AI–Drive method; no mandatory Apps Script, CLI or Node dependency. A source snapshot is available from the verified commit link; A fixed v2.1-drive-rc2 prerelease publication workflow has been prepared; actual publication is verified separately via GitHub Releases. 
+Public Apache-2.0 distribution, primary native AI–Drive method; no mandatory Apps Script, CLI or Node dependency. Published prerelease [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2), exact revision d99ff2a24899bd62b3a697e958d1d514910c33e1, 14 December 2026; verified release workflow 49185684806 passed 39/39 on each OS.nk; A fixed v2.1-drive-rc2 prerelease publication workflow has been prepared; actual publication is verified separately via GitHub Releases. 
 
 | Area | Status |
 |---|---|
@@ -14,3 +14,5 @@ Public Apache-2.0 distribution, primary native AI–Drive method; no mandatory A
 | Independent acceptance | User-copyable prompts delivered; reviewer result and owner approval remain open for synthetic project |
 
 Distribution does not require running another AI or Apps Script. Actual independent case acceptance is a separate gate. No adoption, legal outcome or OpenAI program acceptance claimed. No private source links or genuine case data are intended in public distribution. Earlier test details and limitations remain in TEST-RESULTS.md and docs/AKTARIM-DENETIMI.md.
+
+Post-release main-branch follow-up: optional Apps Script now follows the primary structural checklist for new single/linked projects, refuses a legacy differently named root, writes the technical-view formula and emits handoff drafts. Local mock 14/14 passed; actual runtime and personalized case verification remain open. Released rc2 tag unchanged.

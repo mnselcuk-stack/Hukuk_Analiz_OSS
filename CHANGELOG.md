@@ -16,3 +16,5 @@
 - Added optional paired-trial scoring with strict missing-value, quality, failure and continuity checks. Actual model trials remain unmeasured.
 
 - Confirmed 78/78 cross-platform automated checks and prepared fixed, test-gated v2.1-drive-rc2 prerelease publication.
+
+- Published v2.1-drive-rc2 after exact-revision tests; subsequent optional-helper structural and handoff alignment on main, live Apps Script unverified.

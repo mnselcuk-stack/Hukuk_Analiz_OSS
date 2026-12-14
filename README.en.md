@@ -3,6 +3,8 @@ AI-executed, evidence-based case analysis and project management in authorized G
 
 [Full English operating-document index](docs/en/README.md): main plan, setup, commands, WBS, A–M data dictionary, case plan and both handoff templates. Native schema and command names remain unchanged. The Turkish source is authoritative in case of ambiguity.
 
-[Actual trial protocol and optional scoring utility](benchmarks/PROTOCOL.md). [Verified source snapshot (ZIP)](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/archive/eb71350d002baee115d10c8c3d086754787aa762.zip), pinned to the previous successful revision. No actual model benchmark or formal GitHub Release is claimed.
+[Actual trial protocol and optional scoring utility](benchmarks/PROTOCOL.md). [Verified source snapshot (ZIP)](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/archive/refs/tags/v2.1-drive-rc2.zip), pinned to the previous successful revision. No actual model benchmark is claimed.
 
 [Prerelease notes](releases/v2.1-drive-rc2.md) · [GitHub Releases](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases). The fixed release workflow requires passing Windows and Linux tests and does not change Drive setup.
+
+Published prerelease: [v2.1-drive-rc2](https://github.com/mnselcuk-stack/Hukuk_Analiz_OSS/releases/tag/v2.1-drive-rc2). Subsequent optional-helper fixes on main are not part of that immutable source snapshot.
